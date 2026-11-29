@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-11-28T23:46:13.183Z",
-  "hoje": "2026-11-28",
+  "gerado_em": "2026-11-29T07:42:11.527Z",
+  "hoje": "2026-11-29",
   "canal_youtube": {
     "nome": "Somos A Ponte",
     "url": "https://www.youtube.com/somosaponte"
@@ -16,31 +16,31 @@
   ],
   "recomendacoes": [
     {
-      "texto": "@entranatoca não publica há 50 dias.",
+      "texto": "@entranatoca não publica há 51 dias.",
       "base": "Última publicação em 09/10/2026.",
       "perfil": "@entranatoca",
       "alerta": true
     },
     {
-      "texto": "@estacaodaponte não publica há 41 dias.",
+      "texto": "@estacaodaponte não publica há 42 dias.",
       "base": "Última publicação em 18/10/2026.",
       "perfil": "@estacaodaponte",
       "alerta": true
     },
     {
-      "texto": "@tocaplay_recife não publica há 72 dias.",
+      "texto": "@tocaplay_recife não publica há 73 dias.",
       "base": "Última publicação em 17/09/2026.",
       "perfil": "@tocaplay_recife",
       "alerta": true
     },
     {
       "texto": "Carrossel rende 1,6× mais views que reels em @aponte_recife.",
-      "base": "Mediana de 9.941 views por carrossel (8 no trimestre) contra 6.032 por reels (26).",
+      "base": "Mediana de 9.941 views por carrossel (8 no trimestre) contra 6.033 por reels (26).",
       "perfil": "@aponte_recife"
     },
     {
       "texto": "Duas publicações responderam por 94% das views de @entranatoca no trimestre.",
-      "base": "1.652.307 de 1.764.603 views, em 17 publicações.",
+      "base": "1.652.308 de 1.764.608 views, em 17 publicações.",
       "perfil": "@entranatoca"
     },
     {
@@ -50,11 +50,11 @@
     }
   ],
   "semana": {
-    "label": "Semana de 22/11 a 28/11",
+    "label": "Semana de 29/11 a 05/12",
     "mes_vigente": "Novembro 2026",
     "fila": 11,
     "em_criacao": 12,
-    "entregues": 11,
+    "entregues": 0,
     "entregues_semana_anterior": 11,
     "fila_videos": 8,
     "fila_artes": 5
@@ -175,8 +175,8 @@
           "handle": "@aponte_recife",
           "periodo": "2026-10",
           "publicacoes": 15,
-          "alcance": 56179,
-          "views": 105589,
+          "alcance": 56234,
+          "views": 105629,
           "likes": 4566,
           "comentarios": 184,
           "compartilhamentos": 576,
@@ -188,14 +188,14 @@
             "Imagem": 1,
             "Carrossel": 2
           },
-          "media_views": 7039,
+          "media_views": 7042,
           "destaques": [
             {
               "data": "2026-10-17",
               "tipo": "Carrossel",
               "titulo": "Tudo que você precisa saber sobre a Ponte Entre Ruas 2026",
               "link": "https://www.instagram.com/p/DekzZJMDedC/",
-              "views": 18673,
+              "views": 18682,
               "alcance": 6448,
               "interacoes": 825,
               "taxa": 4.4,
@@ -209,8 +209,8 @@
               "tipo": "Reels",
               "titulo": "Na cidade do Recife, somos uma igreja só, funcionando em três lugares",
               "link": "https://www.instagram.com/reel/De2WdVxpjEI/",
-              "views": 14194,
-              "alcance": 7751,
+              "views": 14200,
+              "alcance": 7761,
               "interacoes": 963,
               "taxa": 6.8,
               "salvamentos": 8,
@@ -223,8 +223,8 @@
               "tipo": "Reels",
               "titulo": "Nossa corrida tá chegando e se você ainda não fez a sua inscrição, corre que é só até domingo",
               "link": "https://www.instagram.com/reel/De2sDvfvua4/",
-              "views": 10678,
-              "alcance": 6385,
+              "views": 10682,
+              "alcance": 6395,
               "interacoes": 516,
               "taxa": 4.8,
               "salvamentos": 8,
@@ -239,7 +239,7 @@
           "periodo": "2026-10",
           "publicacoes": 1,
           "alcance": 959,
-          "views": 2535,
+          "views": 2536,
           "likes": 78,
           "comentarios": 19,
           "compartilhamentos": 0,
@@ -249,15 +249,15 @@
           "por_formato": {
             "Imagem": 1
           },
-          "media_views": 2535,
+          "media_views": 2536,
           "destaques": []
         },
         {
           "handle": "@estacaodaponte",
           "periodo": "2026-10",
           "publicacoes": 4,
-          "alcance": 50616,
-          "views": 91496,
+          "alcance": 50636,
+          "views": 91517,
           "likes": 2474,
           "comentarios": 47,
           "compartilhamentos": 473,
@@ -268,15 +268,15 @@
             "Reels": 2,
             "Imagem": 2
           },
-          "media_views": 22874,
+          "media_views": 22879,
           "destaques": [
             {
               "data": "2026-10-12",
               "tipo": "Imagem",
               "titulo": "| ESTAÇÃO c/ @marcotellesbt 🚉 Neste sábado, teremos uma noite especial no culto da Estação",
               "link": "https://www.instagram.com/p/DeaAlzrS3CV/",
-              "views": 43502,
-              "alcance": 20544,
+              "views": 43508,
+              "alcance": 20550,
               "interacoes": 1063,
               "taxa": 2.4,
               "salvamentos": 20,
@@ -306,8 +306,8 @@
           "handle": "@pontezinha",
           "periodo": "2026-10",
           "publicacoes": 1,
-          "alcance": 2925,
-          "views": 4410,
+          "alcance": 2933,
+          "views": 4417,
           "likes": 212,
           "comentarios": 13,
           "compartilhamentos": 11,
@@ -317,15 +317,15 @@
           "por_formato": {
             "Reels": 1
           },
-          "media_views": 4410,
+          "media_views": 4417,
           "destaques": []
         },
         {
           "handle": "@opatiodaponte",
           "periodo": "2026-10",
           "publicacoes": 5,
-          "alcance": 7944,
-          "views": 13099,
+          "alcance": 7946,
+          "views": 13100,
           "likes": 341,
           "comentarios": 44,
           "compartilhamentos": 97,
@@ -373,8 +373,8 @@
     },
     "youtube": {
       "videos": 14,
-      "views": 11876,
-      "media_views": 848,
+      "views": 11889,
+      "media_views": 849,
       "likes": 327,
       "comentarios": 8,
       "interacoes": 335,
@@ -383,7 +383,7 @@
           "id": "NMr6Kx_QOGQ",
           "titulo": "Depois do Monte - Ep1. \"O sermão se torna carne\" por Digo Karagulian",
           "data": "2026-10-05",
-          "views": 2165,
+          "views": 2166,
           "likes": 48,
           "comentarios": 2,
           "duracao": "PT38M47S",
@@ -395,7 +395,7 @@
           "id": "z-DFTM3eujw",
           "titulo": "Depois do Monte - Ep. 4 - \"Soberania sobre o Caos\" por Pr. Guilherme Franco",
           "data": "2026-10-26",
-          "views": 1804,
+          "views": 1806,
           "likes": 68,
           "comentarios": 0,
           "duracao": "PT47M15S",
@@ -407,7 +407,7 @@
           "id": "msm3u06y1Rs",
           "titulo": "Depois do Monte - Ep2. \"A Fé dos Improváveis\" por Bruno Siqueira",
           "data": "2026-10-12",
-          "views": 1796,
+          "views": 1800,
           "likes": 74,
           "comentarios": 4,
           "duracao": "PT53M21S",
@@ -419,7 +419,7 @@
       "comparativo": {
         "label": "Setembro 2026",
         "views": {
-          "antes": 14900,
+          "antes": 14909,
           "pct": -20.3
         },
         "likes": {
@@ -467,19 +467,19 @@
     "instagram": [
       {
         "handle": "@aponte_recife",
-        "seguidores": 40758,
+        "seguidores": 40763,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-08-01 a 2026-10-31",
           "publicacoes": 36,
-          "alcance": 161090,
-          "views": 295686,
+          "alcance": 161173,
+          "views": 295761,
           "likes": 12788,
           "comentarios": 637,
           "compartilhamentos": 1238,
           "salvamentos": 225,
           "interacoes": 15228,
-          "taxa_engajamento": 5.2,
+          "taxa_engajamento": 5.1,
           "por_formato": {
             "Reels": 26,
             "Imagem": 2,
@@ -491,7 +491,7 @@
               "tipo": "Carrossel",
               "titulo": "Tudo que você precisa saber sobre a Ponte Entre Ruas 2026",
               "link": "https://www.instagram.com/p/DekzZJMDedC/",
-              "views": 18673,
+              "views": 18682,
               "alcance": 6448,
               "interacoes": 825,
               "taxa": 4.4,
@@ -505,7 +505,7 @@
               "tipo": "Reels",
               "titulo": "Os primeiros fios foram lançados",
               "link": "https://www.instagram.com/reel/Dbg00geJE4B/",
-              "views": 15784,
+              "views": 15785,
               "alcance": 10120,
               "interacoes": 994,
               "taxa": 6.3,
@@ -519,8 +519,8 @@
               "tipo": "Reels",
               "titulo": "Na cidade do Recife, somos uma igreja só, funcionando em três lugares",
               "link": "https://www.instagram.com/reel/De2WdVxpjEI/",
-              "views": 14194,
-              "alcance": 7751,
+              "views": 14200,
+              "alcance": 7761,
               "interacoes": 963,
               "taxa": 6.8,
               "salvamentos": 8,
@@ -534,7 +534,7 @@
             "Carrossel": 29.7,
             "Imagem": 6.5
           },
-          "media_views": 8214
+          "media_views": 8216
         },
         "genna_pendente": null,
         "insights": {
@@ -586,12 +586,12 @@
           "periodo": "2026-08-01 a 2026-10-31",
           "publicacoes": 17,
           "alcance": 64903,
-          "views": 1764603,
-          "likes": 148473,
+          "views": 1764608,
+          "likes": 148469,
           "comentarios": 4147,
           "compartilhamentos": 3372,
           "salvamentos": 109,
-          "interacoes": 156638,
+          "interacoes": 156634,
           "taxa_engajamento": 8.9,
           "por_formato": {
             "Imagem": 4,
@@ -604,9 +604,9 @@
               "tipo": "Reels",
               "titulo": "Eles queriam saber o nosso segredo… 👀 A resposta é simples",
               "link": "https://www.instagram.com/reel/DcyhuWXTOPR/",
-              "views": 1074284,
+              "views": 1074285,
               "alcance": 10222,
-              "interacoes": 71999,
+              "interacoes": 71997,
               "taxa": 6.7,
               "salvamentos": 25,
               "compartilhamentos": 1992,
@@ -620,7 +620,7 @@
               "link": "https://www.instagram.com/reel/Dcygo2ezgoH/",
               "views": 578023,
               "alcance": 6563,
-              "interacoes": 79916,
+              "interacoes": 79914,
               "taxa": 13.8,
               "salvamentos": 15,
               "compartilhamentos": 1058,
@@ -632,7 +632,7 @@
               "tipo": "Carrossel",
               "titulo": "Eu sei… depois desses dias de Entocados, dá vontade de nunca mais ir embora",
               "link": "https://www.instagram.com/p/DdFInV2Fszs/",
-              "views": 18685,
+              "views": 18686,
               "alcance": 7053,
               "interacoes": 707,
               "taxa": 3.8,
@@ -659,13 +659,13 @@
       },
       {
         "handle": "@estacaodaponte",
-        "seguidores": 2918,
+        "seguidores": 2920,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-08-01 a 2026-10-31",
           "publicacoes": 7,
-          "alcance": 55410,
-          "views": 103097,
+          "alcance": 55430,
+          "views": 103122,
           "likes": 3036,
           "comentarios": 97,
           "compartilhamentos": 530,
@@ -682,8 +682,8 @@
               "tipo": "Imagem",
               "titulo": "| ESTAÇÃO c/ @marcotellesbt 🚉 Neste sábado, teremos uma noite especial no culto da Estação",
               "link": "https://www.instagram.com/p/DeaAlzrS3CV/",
-              "views": 43502,
-              "alcance": 20544,
+              "views": 43508,
+              "alcance": 20550,
               "interacoes": 1063,
               "taxa": 2.4,
               "salvamentos": 20,
@@ -696,8 +696,8 @@
               "tipo": "Reels",
               "titulo": "🚨 ATENÇÃO, ESTAÇÃO",
               "link": "https://www.instagram.com/reel/DeelCPKxqzE/",
-              "views": 22348,
-              "alcance": 15133,
+              "views": 22354,
+              "alcance": 15140,
               "interacoes": 1092,
               "taxa": 4.9,
               "salvamentos": 11,
@@ -710,8 +710,8 @@
               "tipo": "Reels",
               "titulo": "Que noite especial",
               "link": "https://www.instagram.com/reel/DenjAkkRIQ7/",
-              "views": 18579,
-              "alcance": 11665,
+              "views": 18585,
+              "alcance": 11672,
               "interacoes": 758,
               "taxa": 4.1,
               "salvamentos": 10,
@@ -724,7 +724,7 @@
             "Imagem": 60.3,
             "Reels": 39.7
           },
-          "media_views": 14728
+          "media_views": 14732
         },
         "genna_pendente": null,
         "insights": null,
@@ -736,13 +736,13 @@
       },
       {
         "handle": "@tocaplay_recife",
-        "seguidores": 737,
+        "seguidores": 738,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-08-01 a 2026-10-31",
           "publicacoes": 10,
-          "alcance": 6730,
-          "views": 14799,
+          "alcance": 6733,
+          "views": 14800,
           "likes": 499,
           "comentarios": 32,
           "compartilhamentos": 38,
@@ -759,8 +759,8 @@
               "tipo": "Imagem",
               "titulo": "| QUEM ESTÁ NO CONTROLE",
               "link": "https://www.instagram.com/p/DdPDofdxve5/",
-              "views": 4582,
-              "alcance": 2132,
+              "views": 4583,
+              "alcance": 2135,
               "interacoes": 65,
               "taxa": 1.4,
               "salvamentos": 0,
@@ -813,13 +813,13 @@
       },
       {
         "handle": "@pontezinha",
-        "seguidores": 3195,
+        "seguidores": 3196,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-08-01 a 2026-10-31",
           "publicacoes": 1,
-          "alcance": 2925,
-          "views": 4410,
+          "alcance": 2933,
+          "views": 4417,
           "likes": 212,
           "comentarios": 13,
           "compartilhamentos": 11,
@@ -835,8 +835,8 @@
               "tipo": "Reels",
               "titulo": "Ao infinito... e além",
               "link": "https://www.instagram.com/reel/DfHsovERAEe/",
-              "views": 4410,
-              "alcance": 2925,
+              "views": 4417,
+              "alcance": 2933,
               "interacoes": 244,
               "taxa": 5.5,
               "salvamentos": 4,
@@ -848,7 +848,7 @@
           "alcance_por_formato": {
             "Reels": 100
           },
-          "media_views": 4410
+          "media_views": 4417
         },
         "genna_pendente": null,
         "insights": null,
@@ -860,13 +860,13 @@
       },
       {
         "handle": "@opatiodaponte",
-        "seguidores": 2532,
+        "seguidores": 2533,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-08-01 a 2026-10-31",
           "publicacoes": 17,
-          "alcance": 35349,
-          "views": 71382,
+          "alcance": 35351,
+          "views": 71386,
           "likes": 2369,
           "comentarios": 400,
           "compartilhamentos": 343,
@@ -884,7 +884,7 @@
               "tipo": "Carrossel",
               "titulo": "É AMANHÃ!!! 🎉💚 Você tá sabendo que nosso espaço de convivência tá todo repaginado e cheio de novidades",
               "link": "https://www.instagram.com/p/Ddbhq8lkeL6/",
-              "views": 19097,
+              "views": 19100,
               "alcance": 8133,
               "interacoes": 552,
               "taxa": 2.9,
@@ -940,8 +940,8 @@
     ],
     "youtube": {
       "videos": 35,
-      "views": 41408,
-      "media_views": 1183,
+      "views": 41441,
+      "media_views": 1184,
       "likes": 1406,
       "comentarios": 31,
       "interacoes": 1437,
@@ -950,7 +950,7 @@
           "id": "SSbPP6Ky4NM",
           "titulo": "\"Daniel na Cova dos Leões\" por Digo Karagulian",
           "data": "2026-09-27",
-          "views": 2857,
+          "views": 2858,
           "likes": 76,
           "comentarios": 0,
           "duracao": "PT39M32S",
@@ -961,7 +961,7 @@
           "id": "LAbtODdTGiU",
           "titulo": "\"Falsos profetas e as palavras mais impactantes\" por Guilherme Franco",
           "data": "2026-09-13",
-          "views": 2482,
+          "views": 2484,
           "likes": 92,
           "comentarios": 3,
           "duracao": "PT56M38S",
@@ -972,7 +972,7 @@
           "id": "nFuxxbPNPLs",
           "titulo": "\"Os Dois Fundamentos\" por Guilherme Franco",
           "data": "2026-09-20",
-          "views": 2342,
+          "views": 2344,
           "likes": 70,
           "comentarios": 3,
           "duracao": "PT50M55S",
@@ -983,28 +983,28 @@
       "mensais": [
         {
           "curto": "Ago/26",
-          "views": 14632,
+          "views": 14643,
           "videos": 10
         },
         {
           "curto": "Set/26",
-          "views": 14900,
+          "views": 14909,
           "videos": 11
         },
         {
           "curto": "Out/26",
-          "views": 11876,
+          "views": 11889,
           "videos": 14
         }
       ],
       "inscritos": 19600,
       "ritmo_inscritos": {
         "de": "2026-10-13",
-        "ate": "2026-11-28",
+        "ate": "2026-11-29",
         "diferenca": 100,
-        "por_dia": 2.2
+        "por_dia": 2.1
       },
-      "views_totais": 1350061,
+      "views_totais": 1350251,
       "videos_totais": 1113,
       "fonte": "data-api",
       "top": [
@@ -1012,7 +1012,7 @@
           "id": "SSbPP6Ky4NM",
           "titulo": "\"Daniel na Cova dos Leões\" por Digo Karagulian",
           "data": "2026-09-27",
-          "views": 2857,
+          "views": 2858,
           "likes": 76,
           "comentarios": 0,
           "duracao": "PT39M32S",
@@ -1023,7 +1023,7 @@
           "id": "LAbtODdTGiU",
           "titulo": "\"Falsos profetas e as palavras mais impactantes\" por Guilherme Franco",
           "data": "2026-09-13",
-          "views": 2482,
+          "views": 2484,
           "likes": 92,
           "comentarios": 3,
           "duracao": "PT56M38S",
@@ -1034,7 +1034,7 @@
           "id": "nFuxxbPNPLs",
           "titulo": "\"Os Dois Fundamentos\" por Guilherme Franco",
           "data": "2026-09-20",
-          "views": 2342,
+          "views": 2344,
           "likes": 70,
           "comentarios": 3,
           "duracao": "PT50M55S",
