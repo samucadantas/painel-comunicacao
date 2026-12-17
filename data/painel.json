@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-17T06:11:09.922Z",
+  "gerado_em": "2026-12-17T13:29:03.792Z",
   "hoje": "2026-12-17",
   "canal_youtube": {
     "nome": "Somos A Ponte",
@@ -23,12 +23,12 @@
     },
     {
       "texto": "Duas publicações responderam por 61% das views de @aponte_recife no trimestre.",
-      "base": "399.345 de 652.690 views, em 30 publicações.",
+      "base": "399.349 de 652.730 views, em 30 publicações.",
       "perfil": "@aponte_recife"
     },
     {
       "texto": "Duas publicações responderam por 95% das views de @entranatoca no trimestre.",
-      "base": "1.652.393 de 1.735.750 views, em 11 publicações.",
+      "base": "1.652.396 de 1.735.794 views, em 11 publicações.",
       "perfil": "@entranatoca"
     }
   ],
@@ -148,8 +148,8 @@
           "handle": "@aponte_recife",
           "periodo": "2026-11",
           "publicacoes": 8,
-          "alcance": 254495,
-          "views": 486134,
+          "alcance": 254513,
+          "views": 486171,
           "likes": 14083,
           "comentarios": 777,
           "compartilhamentos": 2298,
@@ -161,14 +161,14 @@
             "Carrossel": 2,
             "Imagem": 1
           },
-          "media_views": 60767,
+          "media_views": 60771,
           "destaques": [
             {
               "data": "2026-11-19",
               "tipo": "Carrossel",
               "titulo": "“Combati o bom combate, acabei a carreira, guardei a fé",
               "link": "https://www.instagram.com/p/Df7IXOUm5AP/",
-              "views": 372997,
+              "views": 373000,
               "alcance": 192041,
               "interacoes": 12045,
               "taxa": 3.2,
@@ -234,7 +234,7 @@
           "periodo": "2026-11",
           "publicacoes": 1,
           "alcance": 4211,
-          "views": 8475,
+          "views": 8481,
           "likes": 235,
           "comentarios": 11,
           "compartilhamentos": 55,
@@ -244,7 +244,7 @@
           "por_formato": {
             "Imagem": 1
           },
-          "media_views": 8475,
+          "media_views": 8481,
           "destaques": []
         },
         {
@@ -285,8 +285,8 @@
     },
     "youtube": {
       "videos": 10,
-      "views": 16123,
-      "media_views": 1612,
+      "views": 16126,
+      "media_views": 1613,
       "likes": 515,
       "comentarios": 16,
       "interacoes": 531,
@@ -295,7 +295,7 @@
           "id": "oM1To9PzOCg",
           "titulo": "Culto Clássico | com Ivan Rocha e Nós em Um",
           "data": "2026-11-18",
-          "views": 2756,
+          "views": 2758,
           "likes": 105,
           "comentarios": 9,
           "duracao": "PT2H7M20S",
@@ -331,7 +331,7 @@
       "comparativo": {
         "label": "Outubro 2026",
         "views": {
-          "antes": 12077,
+          "antes": 12078,
           "pct": 33.5
         },
         "likes": {
@@ -379,13 +379,13 @@
     "instagram": [
       {
         "handle": "@aponte_recife",
-        "seguidores": 40943,
+        "seguidores": 40953,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 30,
-          "alcance": 345570,
-          "views": 652690,
+          "alcance": 345591,
+          "views": 652730,
           "likes": 21455,
           "comentarios": 1062,
           "compartilhamentos": 3125,
@@ -403,7 +403,7 @@
               "tipo": "Carrossel",
               "titulo": "“Combati o bom combate, acabei a carreira, guardei a fé",
               "link": "https://www.instagram.com/p/Df7IXOUm5AP/",
-              "views": 372997,
+              "views": 373000,
               "alcance": 192041,
               "interacoes": 12045,
               "taxa": 3.2,
@@ -417,7 +417,7 @@
               "tipo": "Reels",
               "titulo": "Pontes são construídas sobre pilares",
               "link": "https://www.instagram.com/reel/DfUxbR_pzYD/",
-              "views": 26348,
+              "views": 26349,
               "alcance": 13847,
               "interacoes": 1501,
               "taxa": 5.7,
@@ -431,7 +431,7 @@
               "tipo": "Imagem",
               "titulo": "Vamos celebrar nosso aniversário juntos",
               "link": "https://www.instagram.com/p/DfXQr8-Jw4N/",
-              "views": 25700,
+              "views": 25701,
               "alcance": 11825,
               "interacoes": 1038,
               "taxa": 4,
@@ -446,7 +446,7 @@
             "Reels": 28.3,
             "Imagem": 5
           },
-          "media_views": 21756
+          "media_views": 21758
         },
         "genna_pendente": null,
         "insights": {
@@ -492,18 +492,18 @@
       },
       {
         "handle": "@entranatoca",
-        "seguidores": 7317,
+        "seguidores": 7313,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 11,
-          "alcance": 52251,
-          "views": 1735750,
-          "likes": 147492,
+          "alcance": 52315,
+          "views": 1735794,
+          "likes": 147487,
           "comentarios": 3970,
           "compartilhamentos": 3277,
           "salvamentos": 86,
-          "interacoes": 155306,
+          "interacoes": 155301,
           "taxa_engajamento": 8.9,
           "por_formato": {
             "Imagem": 1,
@@ -516,9 +516,9 @@
               "tipo": "Reels",
               "titulo": "Eles queriam saber o nosso segredo… 👀 A resposta é simples",
               "link": "https://www.instagram.com/reel/DcyhuWXTOPR/",
-              "views": 1074340,
-              "alcance": 10266,
-              "interacoes": 71912,
+              "views": 1074341,
+              "alcance": 10273,
+              "interacoes": 71909,
               "taxa": 6.7,
               "salvamentos": 25,
               "compartilhamentos": 1992,
@@ -530,9 +530,9 @@
               "tipo": "Reels",
               "titulo": "Não é confiando na nossa força",
               "link": "https://www.instagram.com/reel/Dcygo2ezgoH/",
-              "views": 578053,
+              "views": 578055,
               "alcance": 6578,
-              "interacoes": 79859,
+              "interacoes": 79857,
               "taxa": 13.8,
               "salvamentos": 15,
               "compartilhamentos": 1058,
@@ -544,8 +544,8 @@
               "tipo": "Carrossel",
               "titulo": "Eu sei… depois desses dias de Entocados, dá vontade de nunca mais ir embora",
               "link": "https://www.instagram.com/p/DdFInV2Fszs/",
-              "views": 18865,
-              "alcance": 7160,
+              "views": 18870,
+              "alcance": 7167,
               "interacoes": 709,
               "taxa": 3.8,
               "salvamentos": 6,
@@ -559,7 +559,7 @@
             "Carrossel": 2,
             "Imagem": 0.2
           },
-          "media_views": 157795
+          "media_views": 157799
         },
         "genna_pendente": null,
         "insights": null,
@@ -571,7 +571,7 @@
       },
       {
         "handle": "@estacaodaponte",
-        "seguidores": 2911,
+        "seguidores": 2910,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
@@ -733,7 +733,7 @@
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 2,
           "alcance": 7337,
-          "views": 13176,
+          "views": 13183,
           "likes": 450,
           "comentarios": 24,
           "compartilhamentos": 66,
@@ -750,7 +750,7 @@
               "tipo": "Imagem",
               "titulo": "O Natal chegou com um presente especial para a nossa igreja",
               "link": "https://www.instagram.com/p/DgN4jyTRoOT/",
-              "views": 8475,
+              "views": 8481,
               "alcance": 4211,
               "interacoes": 319,
               "taxa": 3.8,
@@ -764,7 +764,7 @@
               "tipo": "Reels",
               "titulo": "Ao infinito... e além",
               "link": "https://www.instagram.com/reel/DfHsovERAEe/",
-              "views": 4701,
+              "views": 4702,
               "alcance": 3126,
               "interacoes": 248,
               "taxa": 5.3,
@@ -778,7 +778,7 @@
             "Imagem": 64.3,
             "Reels": 35.7
           },
-          "media_views": 6588
+          "media_views": 6592
         },
         "genna_pendente": null,
         "insights": null,
@@ -790,18 +790,18 @@
       },
       {
         "handle": "@opatiodaponte",
-        "seguidores": 2559,
+        "seguidores": 2557,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 17,
-          "alcance": 32182,
-          "views": 59812,
-          "likes": 1931,
+          "alcance": 32198,
+          "views": 59821,
+          "likes": 1932,
           "comentarios": 179,
           "compartilhamentos": 278,
           "salvamentos": 45,
-          "interacoes": 2485,
+          "interacoes": 2486,
           "taxa_engajamento": 4.2,
           "por_formato": {
             "Reels": 14,
@@ -857,7 +857,7 @@
             "Carrossel": 40.4,
             "Imagem": 7.8
           },
-          "media_views": 3518
+          "media_views": 3519
         },
         "genna_pendente": null,
         "insights": null,
@@ -870,8 +870,8 @@
     ],
     "youtube": {
       "videos": 35,
-      "views": 43238,
-      "media_views": 1235,
+      "views": 43247,
+      "media_views": 1236,
       "likes": 1322,
       "comentarios": 38,
       "interacoes": 1360,
@@ -891,7 +891,7 @@
           "id": "oM1To9PzOCg",
           "titulo": "Culto Clássico | com Ivan Rocha e Nós em Um",
           "data": "2026-11-18",
-          "views": 2756,
+          "views": 2758,
           "likes": 105,
           "comentarios": 9,
           "duracao": "PT2H7M20S",
@@ -902,7 +902,7 @@
           "id": "LAbtODdTGiU",
           "titulo": "\"Falsos profetas e as palavras mais impactantes\" por Guilherme Franco",
           "data": "2026-09-13",
-          "views": 2544,
+          "views": 2548,
           "likes": 92,
           "comentarios": 3,
           "duracao": "PT56M38S",
@@ -913,17 +913,17 @@
       "mensais": [
         {
           "curto": "Set/26",
-          "views": 15038,
+          "views": 15043,
           "videos": 11
         },
         {
           "curto": "Out/26",
-          "views": 12077,
+          "views": 12078,
           "videos": 14
         },
         {
           "curto": "Nov/26",
-          "views": 16123,
+          "views": 16126,
           "videos": 10
         }
       ],
@@ -953,7 +953,7 @@
           "id": "oM1To9PzOCg",
           "titulo": "Culto Clássico | com Ivan Rocha e Nós em Um",
           "data": "2026-11-18",
-          "views": 2756,
+          "views": 2758,
           "likes": 105,
           "comentarios": 9,
           "duracao": "PT2H7M20S",
@@ -964,7 +964,7 @@
           "id": "LAbtODdTGiU",
           "titulo": "\"Falsos profetas e as palavras mais impactantes\" por Guilherme Franco",
           "data": "2026-09-13",
-          "views": 2544,
+          "views": 2548,
           "likes": 92,
           "comentarios": 3,
           "duracao": "PT56M38S",
