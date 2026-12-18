@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-17T19:49:11.167Z",
-  "hoje": "2026-12-17",
+  "gerado_em": "2026-12-18T00:48:00.908Z",
+  "hoje": "2026-12-18",
   "canal_youtube": {
     "nome": "Somos A Ponte",
     "url": "https://www.youtube.com/somosaponte"
@@ -16,19 +16,19 @@
   ],
   "recomendacoes": [
     {
-      "texto": "@tocaplay_recife não publica há 91 dias.",
+      "texto": "@tocaplay_recife não publica há 92 dias.",
       "base": "Última publicação em 17/09/2026.",
       "perfil": "@tocaplay_recife",
       "alerta": true
     },
     {
       "texto": "Duas publicações responderam por 61% das views de @aponte_recife no trimestre.",
-      "base": "399.352 de 652.798 views, em 30 publicações.",
+      "base": "399.360 de 652.846 views, em 30 publicações.",
       "perfil": "@aponte_recife"
     },
     {
       "texto": "Duas publicações responderam por 95% das views de @entranatoca no trimestre.",
-      "base": "1.652.400 de 1.735.870 views, em 11 publicações.",
+      "base": "1.652.400 de 1.735.926 views, em 11 publicações.",
       "perfil": "@entranatoca"
     }
   ],
@@ -148,29 +148,29 @@
           "handle": "@aponte_recife",
           "periodo": "2026-11",
           "publicacoes": 8,
-          "alcance": 254516,
-          "views": 486208,
-          "likes": 14083,
+          "alcance": 254521,
+          "views": 486241,
+          "likes": 14082,
           "comentarios": 777,
           "compartilhamentos": 2298,
           "salvamentos": 418,
-          "interacoes": 17892,
+          "interacoes": 17891,
           "taxa_engajamento": 3.7,
           "por_formato": {
             "Reels": 5,
             "Carrossel": 2,
             "Imagem": 1
           },
-          "media_views": 60776,
+          "media_views": 60780,
           "destaques": [
             {
               "data": "2026-11-19",
               "tipo": "Carrossel",
               "titulo": "“Combati o bom combate, acabei a carreira, guardei a fé",
               "link": "https://www.instagram.com/p/Df7IXOUm5AP/",
-              "views": 373003,
+              "views": 373011,
               "alcance": 192041,
-              "interacoes": 12045,
+              "interacoes": 12044,
               "taxa": 3.2,
               "salvamentos": 352,
               "compartilhamentos": 1720,
@@ -199,8 +199,8 @@
           "handle": "@estacaodaponte",
           "periodo": "2026-11",
           "publicacoes": 1,
-          "alcance": 1512,
-          "views": 4998,
+          "alcance": 1514,
+          "views": 5000,
           "likes": 174,
           "comentarios": 17,
           "compartilhamentos": 12,
@@ -210,7 +210,7 @@
           "por_formato": {
             "Carrossel": 1
           },
-          "media_views": 4998,
+          "media_views": 5000,
           "destaques": []
         },
         {
@@ -234,7 +234,7 @@
           "periodo": "2026-11",
           "publicacoes": 1,
           "alcance": 4211,
-          "views": 8484,
+          "views": 8491,
           "likes": 235,
           "comentarios": 11,
           "compartilhamentos": 55,
@@ -244,15 +244,15 @@
           "por_formato": {
             "Imagem": 1
           },
-          "media_views": 8484,
+          "media_views": 8491,
           "destaques": []
         },
         {
           "handle": "@opatiodaponte",
           "periodo": "2026-11",
           "publicacoes": 3,
-          "alcance": 1672,
-          "views": 2752,
+          "alcance": 1675,
+          "views": 2754,
           "likes": 96,
           "comentarios": 24,
           "compartilhamentos": 8,
@@ -262,15 +262,15 @@
           "por_formato": {
             "Reels": 3
           },
-          "media_views": 917,
+          "media_views": 918,
           "destaques": [
             {
               "data": "2026-11-10",
               "tipo": "Reels",
               "titulo": "Uma barba bem cuidada não acontece por acaso",
               "link": "https://www.instagram.com/reel/DfkxyzWsDt0/",
-              "views": 1180,
-              "alcance": 671,
+              "views": 1181,
+              "alcance": 672,
               "interacoes": 53,
               "taxa": 4.5,
               "salvamentos": 1,
@@ -285,8 +285,8 @@
     },
     "youtube": {
       "videos": 10,
-      "views": 16132,
-      "media_views": 1613,
+      "views": 16136,
+      "media_views": 1614,
       "likes": 515,
       "comentarios": 16,
       "interacoes": 531,
@@ -295,7 +295,7 @@
           "id": "oM1To9PzOCg",
           "titulo": "Culto Clássico | com Ivan Rocha e Nós em Um",
           "data": "2026-11-18",
-          "views": 2758,
+          "views": 2760,
           "likes": 105,
           "comentarios": 9,
           "duracao": "PT2H7M20S",
@@ -319,7 +319,7 @@
           "id": "ysux_BJZia0",
           "titulo": "Depois do Monte - Ep. 6 - \"Mesa de Pecadores e Odres Novos\" por Pr. Guilherme Franco",
           "data": "2026-11-09",
-          "views": 1790,
+          "views": 1791,
           "likes": 55,
           "comentarios": 1,
           "duracao": "PT50M29S",
@@ -332,7 +332,7 @@
         "label": "Outubro 2026",
         "views": {
           "antes": 12082,
-          "pct": 33.5
+          "pct": 33.6
         },
         "likes": {
           "antes": 332,
@@ -379,18 +379,18 @@
     "instagram": [
       {
         "handle": "@aponte_recife",
-        "seguidores": 40953,
+        "seguidores": 40950,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 30,
-          "alcance": 345594,
-          "views": 652798,
-          "likes": 21454,
+          "alcance": 345641,
+          "views": 652846,
+          "likes": 21453,
           "comentarios": 1062,
           "compartilhamentos": 3125,
           "salvamentos": 559,
-          "interacoes": 26692,
+          "interacoes": 26691,
           "taxa_engajamento": 4.1,
           "por_formato": {
             "Reels": 22,
@@ -403,9 +403,9 @@
               "tipo": "Carrossel",
               "titulo": "“Combati o bom combate, acabei a carreira, guardei a fé",
               "link": "https://www.instagram.com/p/Df7IXOUm5AP/",
-              "views": 373003,
+              "views": 373011,
               "alcance": 192041,
-              "interacoes": 12045,
+              "interacoes": 12044,
               "taxa": 3.2,
               "salvamentos": 352,
               "compartilhamentos": 1720,
@@ -446,7 +446,7 @@
             "Reels": 28.3,
             "Imagem": 5
           },
-          "media_views": 21760
+          "media_views": 21762
         },
         "genna_pendente": null,
         "insights": {
@@ -497,13 +497,13 @@
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 11,
-          "alcance": 52320,
-          "views": 1735870,
-          "likes": 147486,
+          "alcance": 52334,
+          "views": 1735926,
+          "likes": 147487,
           "comentarios": 3970,
           "compartilhamentos": 3277,
           "salvamentos": 86,
-          "interacoes": 155300,
+          "interacoes": 155301,
           "taxa_engajamento": 8.9,
           "por_formato": {
             "Imagem": 1,
@@ -518,7 +518,7 @@
               "link": "https://www.instagram.com/reel/DcyhuWXTOPR/",
               "views": 1074343,
               "alcance": 10273,
-              "interacoes": 71908,
+              "interacoes": 71909,
               "taxa": 6.7,
               "salvamentos": 25,
               "compartilhamentos": 1992,
@@ -544,10 +544,10 @@
               "tipo": "Carrossel",
               "titulo": "Eu sei… depois desses dias de Entocados, dá vontade de nunca mais ir embora",
               "link": "https://www.instagram.com/p/DdFInV2Fszs/",
-              "views": 18895,
+              "views": 18926,
               "alcance": 7167,
               "interacoes": 709,
-              "taxa": 3.8,
+              "taxa": 3.7,
               "salvamentos": 6,
               "compartilhamentos": 53,
               "pct_acima": -88,
@@ -559,7 +559,7 @@
             "Carrossel": 2,
             "Imagem": 0.2
           },
-          "media_views": 157806
+          "media_views": 157811
         },
         "genna_pendente": null,
         "insights": null,
@@ -576,8 +576,8 @@
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 6,
-          "alcance": 54638,
-          "views": 101936,
+          "alcance": 54640,
+          "views": 101944,
           "likes": 2819,
           "comentarios": 73,
           "compartilhamentos": 518,
@@ -595,7 +595,7 @@
               "tipo": "Imagem",
               "titulo": "| ESTAÇÃO c/ @marcotellesbt 🚉 Neste sábado, teremos uma noite especial no culto da Estação",
               "link": "https://www.instagram.com/p/DeaAlzrS3CV/",
-              "views": 43743,
+              "views": 43745,
               "alcance": 20692,
               "interacoes": 1062,
               "taxa": 2.4,
@@ -609,7 +609,7 @@
               "tipo": "Reels",
               "titulo": "🚨 ATENÇÃO, ESTAÇÃO",
               "link": "https://www.instagram.com/reel/DeelCPKxqzE/",
-              "views": 22565,
+              "views": 22567,
               "alcance": 15318,
               "interacoes": 1092,
               "taxa": 4.8,
@@ -623,7 +623,7 @@
               "tipo": "Reels",
               "titulo": "Que noite especial",
               "link": "https://www.instagram.com/reel/DenjAkkRIQ7/",
-              "views": 18823,
+              "views": 18825,
               "alcance": 11838,
               "interacoes": 759,
               "taxa": 4,
@@ -638,7 +638,7 @@
             "Reels": 40.6,
             "Carrossel": 4.9
           },
-          "media_views": 16989
+          "media_views": 16991
         },
         "genna_pendente": null,
         "insights": null,
@@ -733,7 +733,7 @@
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 2,
           "alcance": 7337,
-          "views": 13188,
+          "views": 13197,
           "likes": 450,
           "comentarios": 24,
           "compartilhamentos": 66,
@@ -750,7 +750,7 @@
               "tipo": "Imagem",
               "titulo": "O Natal chegou com um presente especial para a nossa igreja",
               "link": "https://www.instagram.com/p/DgN4jyTRoOT/",
-              "views": 8484,
+              "views": 8491,
               "alcance": 4211,
               "interacoes": 319,
               "taxa": 3.8,
@@ -764,7 +764,7 @@
               "tipo": "Reels",
               "titulo": "Ao infinito... e além",
               "link": "https://www.instagram.com/reel/DfHsovERAEe/",
-              "views": 4704,
+              "views": 4706,
               "alcance": 3126,
               "interacoes": 248,
               "taxa": 5.3,
@@ -778,7 +778,7 @@
             "Imagem": 64.3,
             "Reels": 35.7
           },
-          "media_views": 6594
+          "media_views": 6599
         },
         "genna_pendente": null,
         "insights": null,
@@ -795,8 +795,8 @@
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 17,
-          "alcance": 32239,
-          "views": 59861,
+          "alcance": 32266,
+          "views": 59876,
           "likes": 1934,
           "comentarios": 179,
           "compartilhamentos": 278,
@@ -814,7 +814,7 @@
               "tipo": "Carrossel",
               "titulo": "É AMANHÃ!!! 🎉💚 Você tá sabendo que nosso espaço de convivência tá todo repaginado e cheio de novidades",
               "link": "https://www.instagram.com/p/Ddbhq8lkeL6/",
-              "views": 19238,
+              "views": 19239,
               "alcance": 8205,
               "interacoes": 551,
               "taxa": 2.9,
@@ -857,7 +857,7 @@
             "Carrossel": 40.3,
             "Imagem": 7.8
           },
-          "media_views": 3521
+          "media_views": 3522
         },
         "genna_pendente": null,
         "insights": null,
@@ -870,7 +870,7 @@
     ],
     "youtube": {
       "videos": 35,
-      "views": 43260,
+      "views": 43265,
       "media_views": 1236,
       "likes": 1322,
       "comentarios": 38,
@@ -880,7 +880,7 @@
           "id": "SSbPP6Ky4NM",
           "titulo": "\"Daniel na Cova dos Leões\" por Digo Karagulian",
           "data": "2026-09-27",
-          "views": 2863,
+          "views": 2864,
           "likes": 77,
           "comentarios": 0,
           "duracao": "PT39M32S",
@@ -891,7 +891,7 @@
           "id": "oM1To9PzOCg",
           "titulo": "Culto Clássico | com Ivan Rocha e Nós em Um",
           "data": "2026-11-18",
-          "views": 2758,
+          "views": 2760,
           "likes": 105,
           "comentarios": 9,
           "duracao": "PT2H7M20S",
@@ -913,7 +913,7 @@
       "mensais": [
         {
           "curto": "Set/26",
-          "views": 15046,
+          "views": 15047,
           "videos": 11
         },
         {
@@ -923,16 +923,16 @@
         },
         {
           "curto": "Nov/26",
-          "views": 16132,
+          "views": 16136,
           "videos": 10
         }
       ],
       "inscritos": 19700,
       "ritmo_inscritos": {
         "de": "2026-10-13",
-        "ate": "2026-12-17",
+        "ate": "2026-12-18",
         "diferenca": 200,
-        "por_dia": 3.1
+        "por_dia": 3
       },
       "views_totais": 1361283,
       "videos_totais": 1118,
@@ -942,7 +942,7 @@
           "id": "SSbPP6Ky4NM",
           "titulo": "\"Daniel na Cova dos Leões\" por Digo Karagulian",
           "data": "2026-09-27",
-          "views": 2863,
+          "views": 2864,
           "likes": 77,
           "comentarios": 0,
           "duracao": "PT39M32S",
@@ -953,7 +953,7 @@
           "id": "oM1To9PzOCg",
           "titulo": "Culto Clássico | com Ivan Rocha e Nós em Um",
           "data": "2026-11-18",
-          "views": 2758,
+          "views": 2760,
           "likes": 105,
           "comentarios": 9,
           "duracao": "PT2H7M20S",
