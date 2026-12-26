@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-26T17:46:04.113Z",
+  "gerado_em": "2026-12-26T22:04:05.468Z",
   "hoje": "2026-12-26",
   "canal_youtube": {
     "nome": "Somos A Ponte",
@@ -29,12 +29,12 @@
     },
     {
       "texto": "Duas publicações responderam por 61% das views de @aponte_recife no trimestre.",
-      "base": "401.820 de 658.796 views, em 30 publicações.",
+      "base": "401.827 de 658.848 views, em 30 publicações.",
       "perfil": "@aponte_recife"
     },
     {
       "texto": "Duas publicações responderam por 95% das views de @entranatoca no trimestre.",
-      "base": "1.652.489 de 1.737.121 views, em 11 publicações.",
+      "base": "1.652.492 de 1.737.156 views, em 11 publicações.",
       "perfil": "@entranatoca"
     }
   ],
@@ -149,29 +149,29 @@
           "handle": "@aponte_recife",
           "periodo": "2026-11",
           "publicacoes": 8,
-          "alcance": 258869,
-          "views": 490787,
+          "alcance": 258884,
+          "views": 490829,
           "likes": 14126,
           "comentarios": 778,
           "compartilhamentos": 2306,
           "salvamentos": 417,
-          "interacoes": 17946,
+          "interacoes": 17948,
           "taxa_engajamento": 3.7,
           "por_formato": {
             "Reels": 5,
             "Carrossel": 2,
             "Imagem": 1
           },
-          "media_views": 61348,
+          "media_views": 61354,
           "destaques": [
             {
               "data": "2026-11-19",
               "tipo": "Carrossel",
               "titulo": "“Combati o bom combate, acabei a carreira, guardei a fé",
               "link": "https://www.instagram.com/p/Df7IXOUm5AP/",
-              "views": 375330,
+              "views": 375334,
               "alcance": 193155,
-              "interacoes": 12060,
+              "interacoes": 12059,
               "taxa": 3.2,
               "salvamentos": 351,
               "compartilhamentos": 1724,
@@ -184,8 +184,8 @@
           "handle": "@somosaponte",
           "periodo": "2026-11",
           "publicacoes": 5,
-          "alcance": 39367,
-          "views": 71904,
+          "alcance": 39381,
+          "views": 71907,
           "likes": 2669,
           "comentarios": 33,
           "compartilhamentos": 172,
@@ -209,7 +209,7 @@
               "taxa": 4.1,
               "salvamentos": 28,
               "compartilhamentos": 107,
-              "pct_acima": 110,
+              "pct_acima": 109,
               "thumb": "data:image/jpeg;base64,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"
             },
             {
@@ -249,7 +249,7 @@
           "periodo": "2026-11",
           "publicacoes": 1,
           "alcance": 1531,
-          "views": 5092,
+          "views": 5096,
           "likes": 174,
           "comentarios": 17,
           "compartilhamentos": 12,
@@ -259,7 +259,7 @@
           "por_formato": {
             "Carrossel": 1
           },
-          "media_views": 5092,
+          "media_views": 5096,
           "destaques": []
         },
         {
@@ -283,7 +283,7 @@
           "periodo": "2026-11",
           "publicacoes": 1,
           "alcance": 4724,
-          "views": 9224,
+          "views": 9229,
           "likes": 240,
           "comentarios": 11,
           "compartilhamentos": 55,
@@ -293,7 +293,7 @@
           "por_formato": {
             "Imagem": 1
           },
-          "media_views": 9224,
+          "media_views": 9229,
           "destaques": []
         },
         {
@@ -334,17 +334,17 @@
     },
     "youtube": {
       "videos": 10,
-      "views": 16416,
+      "views": 16421,
       "media_views": 1642,
-      "likes": 520,
+      "likes": 521,
       "comentarios": 16,
-      "interacoes": 536,
+      "interacoes": 537,
       "destaques": [
         {
           "id": "oM1To9PzOCg",
           "titulo": "Culto Clássico | com Ivan Rocha e Nós em Um",
           "data": "2026-11-18",
-          "views": 2828,
+          "views": 2831,
           "likes": 105,
           "comentarios": 9,
           "duracao": "PT2H7M20S",
@@ -369,7 +369,7 @@
           "titulo": "Depois do Monte - Ep. 6 - \"Mesa de Pecadores e Odres Novos\" por Pr. Guilherme Franco",
           "data": "2026-11-09",
           "views": 1829,
-          "likes": 56,
+          "likes": 57,
           "comentarios": 1,
           "duracao": "PT50M29S",
           "url": "https://www.youtube.com/watch?v=ysux_BJZia0",
@@ -385,7 +385,7 @@
         },
         "likes": {
           "antes": 333,
-          "pct": 56.2
+          "pct": 56.5
         },
         "videos": {
           "antes": 14,
@@ -428,18 +428,18 @@
     "instagram": [
       {
         "handle": "@aponte_recife",
-        "seguidores": 41184,
+        "seguidores": 41187,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 30,
-          "alcance": 351252,
-          "views": 658796,
+          "alcance": 351286,
+          "views": 658848,
           "likes": 21517,
           "comentarios": 1063,
           "compartilhamentos": 3134,
           "salvamentos": 559,
-          "interacoes": 26769,
+          "interacoes": 26771,
           "taxa_engajamento": 4.1,
           "por_formato": {
             "Reels": 22,
@@ -452,9 +452,9 @@
               "tipo": "Carrossel",
               "titulo": "“Combati o bom combate, acabei a carreira, guardei a fé",
               "link": "https://www.instagram.com/p/Df7IXOUm5AP/",
-              "views": 375330,
+              "views": 375334,
               "alcance": 193155,
-              "interacoes": 12060,
+              "interacoes": 12059,
               "taxa": 3.2,
               "salvamentos": 351,
               "compartilhamentos": 1724,
@@ -466,7 +466,7 @@
               "tipo": "Reels",
               "titulo": "Pontes são construídas sobre pilares",
               "link": "https://www.instagram.com/reel/DfUxbR_pzYD/",
-              "views": 26490,
+              "views": 26493,
               "alcance": 13973,
               "interacoes": 1505,
               "taxa": 5.7,
@@ -480,8 +480,8 @@
               "tipo": "Imagem",
               "titulo": "Vamos celebrar nosso aniversário juntos",
               "link": "https://www.instagram.com/p/DfXQr8-Jw4N/",
-              "views": 25915,
-              "alcance": 12037,
+              "views": 25920,
+              "alcance": 12043,
               "interacoes": 1040,
               "taxa": 4,
               "salvamentos": 19,
@@ -495,7 +495,7 @@
             "Reels": 28.5,
             "Imagem": 5
           },
-          "media_views": 21960
+          "media_views": 21962
         },
         "genna_pendente": null,
         "insights": {
@@ -541,13 +541,13 @@
       },
       {
         "handle": "@somosaponte",
-        "seguidores": 40275,
+        "seguidores": 40277,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 10,
-          "alcance": 84095,
-          "views": 137736,
+          "alcance": 84109,
+          "views": 137739,
           "likes": 5370,
           "comentarios": 71,
           "compartilhamentos": 367,
@@ -652,18 +652,18 @@
       },
       {
         "handle": "@entranatoca",
-        "seguidores": 7320,
+        "seguidores": 7321,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 11,
-          "alcance": 52887,
-          "views": 1737121,
-          "likes": 137182,
+          "alcance": 52893,
+          "views": 1737156,
+          "likes": 137183,
           "comentarios": 3970,
           "compartilhamentos": 3282,
           "salvamentos": 87,
-          "interacoes": 145004,
+          "interacoes": 145005,
           "taxa_engajamento": 8.3,
           "por_formato": {
             "Imagem": 1,
@@ -676,7 +676,7 @@
               "tipo": "Reels",
               "titulo": "Eles queriam saber o nosso segredo… 👀 A resposta é simples",
               "link": "https://www.instagram.com/reel/DcyhuWXTOPR/",
-              "views": 1074396,
+              "views": 1074398,
               "alcance": 10273,
               "interacoes": 67609,
               "taxa": 6.3,
@@ -690,7 +690,7 @@
               "tipo": "Reels",
               "titulo": "Não é confiando na nossa força",
               "link": "https://www.instagram.com/reel/Dcygo2ezgoH/",
-              "views": 578093,
+              "views": 578094,
               "alcance": 6596,
               "interacoes": 73844,
               "taxa": 12.8,
@@ -704,7 +704,7 @@
               "tipo": "Carrossel",
               "titulo": "Eu sei… depois desses dias de Entocados, dá vontade de nunca mais ir embora",
               "link": "https://www.instagram.com/p/DdFInV2Fszs/",
-              "views": 19086,
+              "views": 19090,
               "alcance": 7244,
               "interacoes": 710,
               "taxa": 3.7,
@@ -719,7 +719,7 @@
             "Carrossel": 2,
             "Imagem": 0.2
           },
-          "media_views": 157920
+          "media_views": 157923
         },
         "genna_pendente": null,
         "insights": null,
@@ -731,13 +731,13 @@
       },
       {
         "handle": "@estacaodaponte",
-        "seguidores": 2904,
+        "seguidores": 2905,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 6,
           "alcance": 54920,
-          "views": 102420,
+          "views": 102432,
           "likes": 2817,
           "comentarios": 73,
           "compartilhamentos": 519,
@@ -755,7 +755,7 @@
               "tipo": "Imagem",
               "titulo": "| ESTAÇÃO c/ @marcotellesbt 🚉 Neste sábado, teremos uma noite especial no culto da Estação",
               "link": "https://www.instagram.com/p/DeaAlzrS3CV/",
-              "views": 43869,
+              "views": 43872,
               "alcance": 20747,
               "interacoes": 1061,
               "taxa": 2.4,
@@ -798,7 +798,7 @@
             "Reels": 40.6,
             "Carrossel": 5
           },
-          "media_views": 17070
+          "media_views": 17072
         },
         "genna_pendente": null,
         "insights": null,
@@ -887,13 +887,13 @@
       },
       {
         "handle": "@pontezinha",
-        "seguidores": 3193,
+        "seguidores": 3194,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 2,
           "alcance": 7954,
-          "views": 14031,
+          "views": 14036,
           "likes": 458,
           "comentarios": 24,
           "compartilhamentos": 66,
@@ -910,13 +910,13 @@
               "tipo": "Imagem",
               "titulo": "O Natal chegou com um presente especial para a nossa igreja",
               "link": "https://www.instagram.com/p/DgN4jyTRoOT/",
-              "views": 9224,
+              "views": 9229,
               "alcance": 4724,
               "interacoes": 323,
               "taxa": 3.5,
               "salvamentos": 11,
               "compartilhamentos": 55,
-              "pct_acima": 31,
+              "pct_acima": 32,
               "thumb": "data:image/jpeg;base64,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"
             },
             {
@@ -930,15 +930,15 @@
               "taxa": 5.2,
               "salvamentos": 4,
               "compartilhamentos": 11,
-              "pct_acima": -31,
+              "pct_acima": -32,
               "thumb": "data:image/jpeg;base64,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"
             }
           ],
           "alcance_por_formato": {
-            "Imagem": 65.7,
-            "Reels": 34.3
+            "Imagem": 65.8,
+            "Reels": 34.2
           },
-          "media_views": 7016
+          "media_views": 7018
         },
         "genna_pendente": null,
         "insights": null,
@@ -1030,11 +1030,11 @@
     ],
     "youtube": {
       "videos": 35,
-      "views": 43670,
+      "views": 43675,
       "media_views": 1248,
-      "likes": 1330,
+      "likes": 1331,
       "comentarios": 38,
-      "interacoes": 1368,
+      "interacoes": 1369,
       "destaques": [
         {
           "id": "SSbPP6Ky4NM",
@@ -1051,7 +1051,7 @@
           "id": "oM1To9PzOCg",
           "titulo": "Culto Clássico | com Ivan Rocha e Nós em Um",
           "data": "2026-11-18",
-          "views": 2828,
+          "views": 2831,
           "likes": 105,
           "comentarios": 9,
           "duracao": "PT2H7M20S",
@@ -1083,7 +1083,7 @@
         },
         {
           "curto": "Nov/26",
-          "views": 16416,
+          "views": 16421,
           "videos": 10
         }
       ],
@@ -1113,7 +1113,7 @@
           "id": "oM1To9PzOCg",
           "titulo": "Culto Clássico | com Ivan Rocha e Nós em Um",
           "data": "2026-11-18",
-          "views": 2828,
+          "views": 2831,
           "likes": 105,
           "comentarios": 9,
           "duracao": "PT2H7M20S",
