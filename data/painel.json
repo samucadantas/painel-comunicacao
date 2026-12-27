@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-27T06:00:59.270Z",
+  "gerado_em": "2026-12-27T13:39:26.838Z",
   "hoje": "2026-12-27",
   "canal_youtube": {
     "nome": "Somos A Ponte",
@@ -29,7 +29,7 @@
     },
     {
       "texto": "Duas publicações responderam por 61% das views de @aponte_recife no trimestre.",
-      "base": "401.857 de 659.018 views, em 30 publicações.",
+      "base": "401.879 de 659.119 views, em 30 publicações.",
       "perfil": "@aponte_recife"
     },
     {
@@ -149,27 +149,27 @@
           "handle": "@aponte_recife",
           "periodo": "2026-11",
           "publicacoes": 8,
-          "alcance": 258908,
-          "views": 490924,
-          "likes": 14128,
+          "alcance": 258927,
+          "views": 490984,
+          "likes": 14133,
           "comentarios": 778,
           "compartilhamentos": 2306,
           "salvamentos": 417,
-          "interacoes": 17950,
+          "interacoes": 17955,
           "taxa_engajamento": 3.7,
           "por_formato": {
             "Reels": 5,
             "Carrossel": 2,
             "Imagem": 1
           },
-          "media_views": 61366,
+          "media_views": 61373,
           "destaques": [
             {
               "data": "2026-11-19",
               "tipo": "Carrossel",
               "titulo": "“Combati o bom combate, acabei a carreira, guardei a fé",
               "link": "https://www.instagram.com/p/Df7IXOUm5AP/",
-              "views": 375357,
+              "views": 375373,
               "alcance": 193155,
               "interacoes": 12059,
               "taxa": 3.2,
@@ -184,28 +184,28 @@
           "handle": "@somosaponte",
           "periodo": "2026-11",
           "publicacoes": 5,
-          "alcance": 39408,
-          "views": 71970,
-          "likes": 2670,
+          "alcance": 39435,
+          "views": 71996,
+          "likes": 2671,
           "comentarios": 33,
           "compartilhamentos": 172,
           "salvamentos": 54,
-          "interacoes": 3066,
+          "interacoes": 3067,
           "taxa_engajamento": 4.3,
           "por_formato": {
             "Carrossel": 2,
             "Reels": 3
           },
-          "media_views": 14394,
+          "media_views": 14399,
           "destaques": [
             {
               "data": "2026-11-01",
               "tipo": "Carrossel",
               "titulo": "A Reforma Protestante reafirmou o Evangelho de Jesus Cristo como o centro da nossa caminhada",
               "link": "https://www.instagram.com/p/DfLdRCyANsz/",
-              "views": 30141,
+              "views": 30146,
               "alcance": 13243,
-              "interacoes": 1229,
+              "interacoes": 1230,
               "taxa": 4.1,
               "salvamentos": 28,
               "compartilhamentos": 107,
@@ -248,8 +248,8 @@
           "handle": "@estacaodaponte",
           "periodo": "2026-11",
           "publicacoes": 1,
-          "alcance": 1533,
-          "views": 5098,
+          "alcance": 1535,
+          "views": 5104,
           "likes": 174,
           "comentarios": 17,
           "compartilhamentos": 12,
@@ -259,7 +259,7 @@
           "por_formato": {
             "Carrossel": 1
           },
-          "media_views": 5098,
+          "media_views": 5104,
           "destaques": []
         },
         {
@@ -283,17 +283,17 @@
           "periodo": "2026-11",
           "publicacoes": 1,
           "alcance": 4724,
-          "views": 9245,
-          "likes": 241,
+          "views": 9257,
+          "likes": 242,
           "comentarios": 11,
           "compartilhamentos": 55,
           "salvamentos": 11,
-          "interacoes": 324,
+          "interacoes": 325,
           "taxa_engajamento": 3.5,
           "por_formato": {
             "Imagem": 1
           },
-          "media_views": 9245,
+          "media_views": 9257,
           "destaques": []
         },
         {
@@ -380,7 +380,7 @@
       "comparativo": {
         "label": "Outubro 2026",
         "views": {
-          "antes": 12119,
+          "antes": 12120,
           "pct": 35.5
         },
         "likes": {
@@ -428,18 +428,18 @@
     "instagram": [
       {
         "handle": "@aponte_recife",
-        "seguidores": 41186,
+        "seguidores": 41192,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 30,
-          "alcance": 351346,
-          "views": 659018,
-          "likes": 21521,
+          "alcance": 351386,
+          "views": 659119,
+          "likes": 21526,
           "comentarios": 1063,
           "compartilhamentos": 3134,
           "salvamentos": 559,
-          "interacoes": 26775,
+          "interacoes": 26780,
           "taxa_engajamento": 4.1,
           "por_formato": {
             "Reels": 22,
@@ -452,7 +452,7 @@
               "tipo": "Carrossel",
               "titulo": "“Combati o bom combate, acabei a carreira, guardei a fé",
               "link": "https://www.instagram.com/p/Df7IXOUm5AP/",
-              "views": 375357,
+              "views": 375373,
               "alcance": 193155,
               "interacoes": 12059,
               "taxa": 3.2,
@@ -466,9 +466,9 @@
               "tipo": "Reels",
               "titulo": "Pontes são construídas sobre pilares",
               "link": "https://www.instagram.com/reel/DfUxbR_pzYD/",
-              "views": 26500,
+              "views": 26506,
               "alcance": 13977,
-              "interacoes": 1505,
+              "interacoes": 1506,
               "taxa": 5.7,
               "salvamentos": 12,
               "compartilhamentos": 150,
@@ -480,9 +480,9 @@
               "tipo": "Imagem",
               "titulo": "Vamos celebrar nosso aniversário juntos",
               "link": "https://www.instagram.com/p/DfXQr8-Jw4N/",
-              "views": 25928,
+              "views": 25934,
               "alcance": 12046,
-              "interacoes": 1040,
+              "interacoes": 1041,
               "taxa": 4,
               "salvamentos": 19,
               "compartilhamentos": 159,
@@ -495,7 +495,7 @@
             "Reels": 28.5,
             "Imagem": 5
           },
-          "media_views": 21967
+          "media_views": 21971
         },
         "genna_pendente": null,
         "insights": {
@@ -541,18 +541,18 @@
       },
       {
         "handle": "@somosaponte",
-        "seguidores": 40277,
+        "seguidores": 40274,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 10,
-          "alcance": 84183,
-          "views": 137823,
-          "likes": 5371,
+          "alcance": 84221,
+          "views": 137852,
+          "likes": 5372,
           "comentarios": 71,
           "compartilhamentos": 367,
           "salvamentos": 144,
-          "interacoes": 6196,
+          "interacoes": 6197,
           "taxa_engajamento": 4.5,
           "por_formato": {
             "Carrossel": 2,
@@ -564,9 +564,9 @@
               "tipo": "Carrossel",
               "titulo": "A Reforma Protestante reafirmou o Evangelho de Jesus Cristo como o centro da nossa caminhada",
               "link": "https://www.instagram.com/p/DfLdRCyANsz/",
-              "views": 30141,
+              "views": 30146,
               "alcance": 13243,
-              "interacoes": 1229,
+              "interacoes": 1230,
               "taxa": 4.1,
               "salvamentos": 28,
               "compartilhamentos": 107,
@@ -606,7 +606,7 @@
             "Reels": 65.8,
             "Carrossel": 34.2
           },
-          "media_views": 13782
+          "media_views": 13785
         },
         "genna_pendente": null,
         "insights": {
@@ -652,7 +652,7 @@
       },
       {
         "handle": "@entranatoca",
-        "seguidores": 7322,
+        "seguidores": 7325,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
@@ -736,8 +736,8 @@
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 6,
-          "alcance": 54930,
-          "views": 102459,
+          "alcance": 54942,
+          "views": 102479,
           "likes": 2817,
           "comentarios": 73,
           "compartilhamentos": 519,
@@ -755,8 +755,8 @@
               "tipo": "Imagem",
               "titulo": "| ESTAÇÃO c/ @marcotellesbt 🚉 Neste sábado, teremos uma noite especial no culto da Estação",
               "link": "https://www.instagram.com/p/DeaAlzrS3CV/",
-              "views": 43878,
-              "alcance": 20747,
+              "views": 43880,
+              "alcance": 20752,
               "interacoes": 1061,
               "taxa": 2.4,
               "salvamentos": 20,
@@ -769,8 +769,8 @@
               "tipo": "Reels",
               "titulo": "🚨 ATENÇÃO, ESTAÇÃO",
               "link": "https://www.instagram.com/reel/DeelCPKxqzE/",
-              "views": 22646,
-              "alcance": 15407,
+              "views": 22648,
+              "alcance": 15410,
               "interacoes": 1092,
               "taxa": 4.8,
               "salvamentos": 11,
@@ -783,8 +783,8 @@
               "tipo": "Reels",
               "titulo": "Que noite especial",
               "link": "https://www.instagram.com/reel/DenjAkkRIQ7/",
-              "views": 18937,
-              "alcance": 11914,
+              "views": 18943,
+              "alcance": 11916,
               "interacoes": 760,
               "taxa": 4,
               "salvamentos": 10,
@@ -798,7 +798,7 @@
             "Reels": 40.6,
             "Carrossel": 5
           },
-          "media_views": 17077
+          "media_views": 17080
         },
         "genna_pendente": null,
         "insights": null,
@@ -893,12 +893,12 @@
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 2,
           "alcance": 7964,
-          "views": 14060,
-          "likes": 459,
+          "views": 14075,
+          "likes": 460,
           "comentarios": 24,
           "compartilhamentos": 66,
           "salvamentos": 15,
-          "interacoes": 575,
+          "interacoes": 576,
           "taxa_engajamento": 4.1,
           "por_formato": {
             "Imagem": 1,
@@ -910,9 +910,9 @@
               "tipo": "Imagem",
               "titulo": "O Natal chegou com um presente especial para a nossa igreja",
               "link": "https://www.instagram.com/p/DgN4jyTRoOT/",
-              "views": 9245,
+              "views": 9257,
               "alcance": 4724,
-              "interacoes": 324,
+              "interacoes": 325,
               "taxa": 3.5,
               "salvamentos": 11,
               "compartilhamentos": 55,
@@ -924,7 +924,7 @@
               "tipo": "Reels",
               "titulo": "Ao infinito... e além",
               "link": "https://www.instagram.com/reel/DfHsovERAEe/",
-              "views": 4815,
+              "views": 4818,
               "alcance": 3240,
               "interacoes": 251,
               "taxa": 5.2,
@@ -938,7 +938,7 @@
             "Imagem": 65.8,
             "Reels": 34.2
           },
-          "media_views": 7030
+          "media_views": 7038
         },
         "genna_pendente": null,
         "insights": null,
@@ -950,13 +950,13 @@
       },
       {
         "handle": "@opatiodaponte",
-        "seguidores": 2558,
+        "seguidores": 2560,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 17,
-          "alcance": 32554,
-          "views": 60284,
+          "alcance": 32560,
+          "views": 60285,
           "likes": 1943,
           "comentarios": 180,
           "compartilhamentos": 281,
@@ -974,8 +974,8 @@
               "tipo": "Carrossel",
               "titulo": "É AMANHÃ!!! 🎉💚 Você tá sabendo que nosso espaço de convivência tá todo repaginado e cheio de novidades",
               "link": "https://www.instagram.com/p/Ddbhq8lkeL6/",
-              "views": 19279,
-              "alcance": 8239,
+              "views": 19280,
+              "alcance": 8245,
               "interacoes": 552,
               "taxa": 2.9,
               "salvamentos": 8,
@@ -1030,7 +1030,7 @@
     ],
     "youtube": {
       "videos": 35,
-      "views": 43680,
+      "views": 43681,
       "media_views": 1248,
       "likes": 1332,
       "comentarios": 38,
@@ -1078,7 +1078,7 @@
         },
         {
           "curto": "Out/26",
-          "views": 12119,
+          "views": 12120,
           "videos": 14
         },
         {
