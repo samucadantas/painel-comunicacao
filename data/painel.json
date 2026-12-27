@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-26T22:04:05.468Z",
-  "hoje": "2026-12-26",
+  "gerado_em": "2026-12-27T06:00:59.270Z",
+  "hoje": "2026-12-27",
   "canal_youtube": {
     "nome": "Somos A Ponte",
     "url": "https://www.youtube.com/somosaponte"
@@ -16,35 +16,35 @@
   ],
   "recomendacoes": [
     {
-      "texto": "@tocaplay_recife não publica há 100 dias.",
+      "texto": "@tocaplay_recife não publica há 101 dias.",
       "base": "Última publicação em 17/09/2026.",
       "perfil": "@tocaplay_recife",
       "alerta": true
     },
     {
-      "texto": "@pontezinha não publica há 30 dias.",
+      "texto": "@pontezinha não publica há 31 dias.",
       "base": "Última publicação em 26/11/2026.",
       "perfil": "@pontezinha",
       "alerta": true
     },
     {
       "texto": "Duas publicações responderam por 61% das views de @aponte_recife no trimestre.",
-      "base": "401.827 de 658.848 views, em 30 publicações.",
+      "base": "401.857 de 659.018 views, em 30 publicações.",
       "perfil": "@aponte_recife"
     },
     {
       "texto": "Duas publicações responderam por 95% das views de @entranatoca no trimestre.",
-      "base": "1.652.492 de 1.737.156 views, em 11 publicações.",
+      "base": "1.652.495 de 1.737.174 views, em 11 publicações.",
       "perfil": "@entranatoca"
     }
   ],
   "semana": {
-    "label": "Semana de 20/12 a 26/12",
+    "label": "Semana de 27/12 a 02/01",
     "mes_vigente": "Dezembro 2026",
-    "fila": 9,
-    "em_criacao": 8,
-    "entregues": 17,
-    "entregues_semana_anterior": 12,
+    "fila": 8,
+    "em_criacao": 9,
+    "entregues": 0,
+    "entregues_semana_anterior": 17,
     "fila_videos": 4,
     "fila_artes": 7
   },
@@ -149,27 +149,27 @@
           "handle": "@aponte_recife",
           "periodo": "2026-11",
           "publicacoes": 8,
-          "alcance": 258884,
-          "views": 490829,
-          "likes": 14126,
+          "alcance": 258908,
+          "views": 490924,
+          "likes": 14128,
           "comentarios": 778,
           "compartilhamentos": 2306,
           "salvamentos": 417,
-          "interacoes": 17948,
+          "interacoes": 17950,
           "taxa_engajamento": 3.7,
           "por_formato": {
             "Reels": 5,
             "Carrossel": 2,
             "Imagem": 1
           },
-          "media_views": 61354,
+          "media_views": 61366,
           "destaques": [
             {
               "data": "2026-11-19",
               "tipo": "Carrossel",
               "titulo": "“Combati o bom combate, acabei a carreira, guardei a fé",
               "link": "https://www.instagram.com/p/Df7IXOUm5AP/",
-              "views": 375334,
+              "views": 375357,
               "alcance": 193155,
               "interacoes": 12059,
               "taxa": 3.2,
@@ -184,26 +184,26 @@
           "handle": "@somosaponte",
           "periodo": "2026-11",
           "publicacoes": 5,
-          "alcance": 39381,
-          "views": 71907,
-          "likes": 2669,
+          "alcance": 39408,
+          "views": 71970,
+          "likes": 2670,
           "comentarios": 33,
           "compartilhamentos": 172,
           "salvamentos": 54,
-          "interacoes": 3065,
+          "interacoes": 3066,
           "taxa_engajamento": 4.3,
           "por_formato": {
             "Carrossel": 2,
             "Reels": 3
           },
-          "media_views": 14381,
+          "media_views": 14394,
           "destaques": [
             {
               "data": "2026-11-01",
               "tipo": "Carrossel",
               "titulo": "A Reforma Protestante reafirmou o Evangelho de Jesus Cristo como o centro da nossa caminhada",
               "link": "https://www.instagram.com/p/DfLdRCyANsz/",
-              "views": 30128,
+              "views": 30141,
               "alcance": 13243,
               "interacoes": 1229,
               "taxa": 4.1,
@@ -217,8 +217,8 @@
               "tipo": "Carrossel",
               "titulo": "Toda história tem um começo",
               "link": "https://www.instagram.com/p/DgTJKrzH2QB/",
-              "views": 16985,
-              "alcance": 6490,
+              "views": 16993,
+              "alcance": 6497,
               "interacoes": 898,
               "taxa": 5.3,
               "salvamentos": 16,
@@ -248,8 +248,8 @@
           "handle": "@estacaodaponte",
           "periodo": "2026-11",
           "publicacoes": 1,
-          "alcance": 1531,
-          "views": 5096,
+          "alcance": 1533,
+          "views": 5098,
           "likes": 174,
           "comentarios": 17,
           "compartilhamentos": 12,
@@ -259,7 +259,7 @@
           "por_formato": {
             "Carrossel": 1
           },
-          "media_views": 5096,
+          "media_views": 5098,
           "destaques": []
         },
         {
@@ -283,25 +283,25 @@
           "periodo": "2026-11",
           "publicacoes": 1,
           "alcance": 4724,
-          "views": 9229,
-          "likes": 240,
+          "views": 9245,
+          "likes": 241,
           "comentarios": 11,
           "compartilhamentos": 55,
           "salvamentos": 11,
-          "interacoes": 323,
+          "interacoes": 324,
           "taxa_engajamento": 3.5,
           "por_formato": {
             "Imagem": 1
           },
-          "media_views": 9229,
+          "media_views": 9245,
           "destaques": []
         },
         {
           "handle": "@opatiodaponte",
           "periodo": "2026-11",
           "publicacoes": 3,
-          "alcance": 1718,
-          "views": 2835,
+          "alcance": 1722,
+          "views": 2838,
           "likes": 96,
           "comentarios": 24,
           "compartilhamentos": 8,
@@ -311,7 +311,7 @@
           "por_formato": {
             "Reels": 3
           },
-          "media_views": 945,
+          "media_views": 946,
           "destaques": [
             {
               "data": "2026-11-10",
@@ -334,7 +334,7 @@
     },
     "youtube": {
       "videos": 10,
-      "views": 16421,
+      "views": 16424,
       "media_views": 1642,
       "likes": 521,
       "comentarios": 16,
@@ -368,7 +368,7 @@
           "id": "ysux_BJZia0",
           "titulo": "Depois do Monte - Ep. 6 - \"Mesa de Pecadores e Odres Novos\" por Pr. Guilherme Franco",
           "data": "2026-11-09",
-          "views": 1829,
+          "views": 1830,
           "likes": 57,
           "comentarios": 1,
           "duracao": "PT50M29S",
@@ -380,12 +380,12 @@
       "comparativo": {
         "label": "Outubro 2026",
         "views": {
-          "antes": 12117,
+          "antes": 12119,
           "pct": 35.5
         },
         "likes": {
-          "antes": 333,
-          "pct": 56.5
+          "antes": 334,
+          "pct": 56
         },
         "videos": {
           "antes": 14,
@@ -428,18 +428,18 @@
     "instagram": [
       {
         "handle": "@aponte_recife",
-        "seguidores": 41187,
+        "seguidores": 41186,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 30,
-          "alcance": 351286,
-          "views": 658848,
-          "likes": 21517,
+          "alcance": 351346,
+          "views": 659018,
+          "likes": 21521,
           "comentarios": 1063,
           "compartilhamentos": 3134,
           "salvamentos": 559,
-          "interacoes": 26771,
+          "interacoes": 26775,
           "taxa_engajamento": 4.1,
           "por_formato": {
             "Reels": 22,
@@ -452,7 +452,7 @@
               "tipo": "Carrossel",
               "titulo": "“Combati o bom combate, acabei a carreira, guardei a fé",
               "link": "https://www.instagram.com/p/Df7IXOUm5AP/",
-              "views": 375334,
+              "views": 375357,
               "alcance": 193155,
               "interacoes": 12059,
               "taxa": 3.2,
@@ -466,8 +466,8 @@
               "tipo": "Reels",
               "titulo": "Pontes são construídas sobre pilares",
               "link": "https://www.instagram.com/reel/DfUxbR_pzYD/",
-              "views": 26493,
-              "alcance": 13973,
+              "views": 26500,
+              "alcance": 13977,
               "interacoes": 1505,
               "taxa": 5.7,
               "salvamentos": 12,
@@ -480,8 +480,8 @@
               "tipo": "Imagem",
               "titulo": "Vamos celebrar nosso aniversário juntos",
               "link": "https://www.instagram.com/p/DfXQr8-Jw4N/",
-              "views": 25920,
-              "alcance": 12043,
+              "views": 25928,
+              "alcance": 12046,
               "interacoes": 1040,
               "taxa": 4,
               "salvamentos": 19,
@@ -495,7 +495,7 @@
             "Reels": 28.5,
             "Imagem": 5
           },
-          "media_views": 21962
+          "media_views": 21967
         },
         "genna_pendente": null,
         "insights": {
@@ -546,13 +546,13 @@
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 10,
-          "alcance": 84109,
-          "views": 137739,
-          "likes": 5370,
+          "alcance": 84183,
+          "views": 137823,
+          "likes": 5371,
           "comentarios": 71,
           "compartilhamentos": 367,
           "salvamentos": 144,
-          "interacoes": 6195,
+          "interacoes": 6196,
           "taxa_engajamento": 4.5,
           "por_formato": {
             "Carrossel": 2,
@@ -564,7 +564,7 @@
               "tipo": "Carrossel",
               "titulo": "A Reforma Protestante reafirmou o Evangelho de Jesus Cristo como o centro da nossa caminhada",
               "link": "https://www.instagram.com/p/DfLdRCyANsz/",
-              "views": 30128,
+              "views": 30141,
               "alcance": 13243,
               "interacoes": 1229,
               "taxa": 4.1,
@@ -578,7 +578,7 @@
               "tipo": "Reels",
               "titulo": "Estamos começando uma nova série de mensagens em todas as nossas igrejas, com o título",
               "link": "https://www.instagram.com/reel/DeCHgZghN1b/",
-              "views": 24426,
+              "views": 24427,
               "alcance": 15542,
               "interacoes": 1593,
               "taxa": 6.5,
@@ -592,8 +592,8 @@
               "tipo": "Carrossel",
               "titulo": "Toda história tem um começo",
               "link": "https://www.instagram.com/p/DgTJKrzH2QB/",
-              "views": 16985,
-              "alcance": 6490,
+              "views": 16993,
+              "alcance": 6497,
               "interacoes": 898,
               "taxa": 5.3,
               "salvamentos": 16,
@@ -606,7 +606,7 @@
             "Reels": 65.8,
             "Carrossel": 34.2
           },
-          "media_views": 13774
+          "media_views": 13782
         },
         "genna_pendente": null,
         "insights": {
@@ -652,18 +652,18 @@
       },
       {
         "handle": "@entranatoca",
-        "seguidores": 7321,
+        "seguidores": 7322,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 11,
           "alcance": 52893,
-          "views": 1737156,
-          "likes": 137183,
+          "views": 1737174,
+          "likes": 137182,
           "comentarios": 3970,
           "compartilhamentos": 3282,
           "salvamentos": 87,
-          "interacoes": 145005,
+          "interacoes": 145004,
           "taxa_engajamento": 8.3,
           "por_formato": {
             "Imagem": 1,
@@ -676,9 +676,9 @@
               "tipo": "Reels",
               "titulo": "Eles queriam saber o nosso segredo… 👀 A resposta é simples",
               "link": "https://www.instagram.com/reel/DcyhuWXTOPR/",
-              "views": 1074398,
+              "views": 1074400,
               "alcance": 10273,
-              "interacoes": 67609,
+              "interacoes": 67608,
               "taxa": 6.3,
               "salvamentos": 25,
               "compartilhamentos": 1992,
@@ -690,7 +690,7 @@
               "tipo": "Reels",
               "titulo": "Não é confiando na nossa força",
               "link": "https://www.instagram.com/reel/Dcygo2ezgoH/",
-              "views": 578094,
+              "views": 578095,
               "alcance": 6596,
               "interacoes": 73844,
               "taxa": 12.8,
@@ -704,7 +704,7 @@
               "tipo": "Carrossel",
               "titulo": "Eu sei… depois desses dias de Entocados, dá vontade de nunca mais ir embora",
               "link": "https://www.instagram.com/p/DdFInV2Fszs/",
-              "views": 19090,
+              "views": 19092,
               "alcance": 7244,
               "interacoes": 710,
               "taxa": 3.7,
@@ -719,7 +719,7 @@
             "Carrossel": 2,
             "Imagem": 0.2
           },
-          "media_views": 157923
+          "media_views": 157925
         },
         "genna_pendente": null,
         "insights": null,
@@ -736,8 +736,8 @@
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 6,
-          "alcance": 54920,
-          "views": 102432,
+          "alcance": 54930,
+          "views": 102459,
           "likes": 2817,
           "comentarios": 73,
           "compartilhamentos": 519,
@@ -755,7 +755,7 @@
               "tipo": "Imagem",
               "titulo": "| ESTAÇÃO c/ @marcotellesbt 🚉 Neste sábado, teremos uma noite especial no culto da Estação",
               "link": "https://www.instagram.com/p/DeaAlzrS3CV/",
-              "views": 43872,
+              "views": 43878,
               "alcance": 20747,
               "interacoes": 1061,
               "taxa": 2.4,
@@ -769,7 +769,7 @@
               "tipo": "Reels",
               "titulo": "🚨 ATENÇÃO, ESTAÇÃO",
               "link": "https://www.instagram.com/reel/DeelCPKxqzE/",
-              "views": 22640,
+              "views": 22646,
               "alcance": 15407,
               "interacoes": 1092,
               "taxa": 4.8,
@@ -783,7 +783,7 @@
               "tipo": "Reels",
               "titulo": "Que noite especial",
               "link": "https://www.instagram.com/reel/DenjAkkRIQ7/",
-              "views": 18926,
+              "views": 18937,
               "alcance": 11914,
               "interacoes": 760,
               "taxa": 4,
@@ -798,7 +798,7 @@
             "Reels": 40.6,
             "Carrossel": 5
           },
-          "media_views": 17072
+          "media_views": 17077
         },
         "genna_pendente": null,
         "insights": null,
@@ -816,7 +816,7 @@
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 4,
           "alcance": 4133,
-          "views": 8876,
+          "views": 8877,
           "likes": 236,
           "comentarios": 4,
           "compartilhamentos": 21,
@@ -833,7 +833,7 @@
               "tipo": "Imagem",
               "titulo": "| QUEM ESTÁ NO CONTROLE",
               "link": "https://www.instagram.com/p/DdPDofdxve5/",
-              "views": 4749,
+              "views": 4750,
               "alcance": 2231,
               "interacoes": 65,
               "taxa": 1.4,
@@ -892,13 +892,13 @@
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 2,
-          "alcance": 7954,
-          "views": 14036,
-          "likes": 458,
+          "alcance": 7964,
+          "views": 14060,
+          "likes": 459,
           "comentarios": 24,
           "compartilhamentos": 66,
           "salvamentos": 15,
-          "interacoes": 574,
+          "interacoes": 575,
           "taxa_engajamento": 4.1,
           "por_formato": {
             "Imagem": 1,
@@ -910,9 +910,9 @@
               "tipo": "Imagem",
               "titulo": "O Natal chegou com um presente especial para a nossa igreja",
               "link": "https://www.instagram.com/p/DgN4jyTRoOT/",
-              "views": 9229,
+              "views": 9245,
               "alcance": 4724,
-              "interacoes": 323,
+              "interacoes": 324,
               "taxa": 3.5,
               "salvamentos": 11,
               "compartilhamentos": 55,
@@ -924,8 +924,8 @@
               "tipo": "Reels",
               "titulo": "Ao infinito... e além",
               "link": "https://www.instagram.com/reel/DfHsovERAEe/",
-              "views": 4807,
-              "alcance": 3230,
+              "views": 4815,
+              "alcance": 3240,
               "interacoes": 251,
               "taxa": 5.2,
               "salvamentos": 4,
@@ -938,7 +938,7 @@
             "Imagem": 65.8,
             "Reels": 34.2
           },
-          "media_views": 7018
+          "media_views": 7030
         },
         "genna_pendente": null,
         "insights": null,
@@ -955,8 +955,8 @@
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 17,
-          "alcance": 32548,
-          "views": 60273,
+          "alcance": 32554,
+          "views": 60284,
           "likes": 1943,
           "comentarios": 180,
           "compartilhamentos": 281,
@@ -974,7 +974,7 @@
               "tipo": "Carrossel",
               "titulo": "É AMANHÃ!!! 🎉💚 Você tá sabendo que nosso espaço de convivência tá todo repaginado e cheio de novidades",
               "link": "https://www.instagram.com/p/Ddbhq8lkeL6/",
-              "views": 19278,
+              "views": 19279,
               "alcance": 8239,
               "interacoes": 552,
               "taxa": 2.9,
@@ -1017,7 +1017,7 @@
             "Carrossel": 40.1,
             "Imagem": 7.8
           },
-          "media_views": 3545
+          "media_views": 3546
         },
         "genna_pendente": null,
         "insights": null,
@@ -1030,11 +1030,11 @@
     ],
     "youtube": {
       "videos": 35,
-      "views": 43675,
+      "views": 43680,
       "media_views": 1248,
-      "likes": 1331,
+      "likes": 1332,
       "comentarios": 38,
-      "interacoes": 1369,
+      "interacoes": 1370,
       "destaques": [
         {
           "id": "SSbPP6Ky4NM",
@@ -1078,23 +1078,23 @@
         },
         {
           "curto": "Out/26",
-          "views": 12117,
+          "views": 12119,
           "videos": 14
         },
         {
           "curto": "Nov/26",
-          "views": 16421,
+          "views": 16424,
           "videos": 10
         }
       ],
       "inscritos": 19700,
       "ritmo_inscritos": {
         "de": "2026-10-13",
-        "ate": "2026-12-26",
+        "ate": "2026-12-27",
         "diferenca": 200,
         "por_dia": 2.7
       },
-      "views_totais": 1366905,
+      "views_totais": 1367083,
       "videos_totais": 1121,
       "fonte": "data-api",
       "top": [
