@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-28T22:44:06.813Z",
-  "hoje": "2026-12-28",
+  "gerado_em": "2026-12-29T07:25:21.700Z",
+  "hoje": "2026-12-29",
   "canal_youtube": {
     "nome": "Somos A Ponte",
     "url": "https://www.youtube.com/somosaponte"
@@ -16,25 +16,25 @@
   ],
   "recomendacoes": [
     {
-      "texto": "@tocaplay_recife não publica há 102 dias.",
+      "texto": "@tocaplay_recife não publica há 103 dias.",
       "base": "Última publicação em 17/09/2026.",
       "perfil": "@tocaplay_recife",
       "alerta": true
     },
     {
-      "texto": "@pontezinha não publica há 32 dias.",
+      "texto": "@pontezinha não publica há 33 dias.",
       "base": "Última publicação em 26/11/2026.",
       "perfil": "@pontezinha",
       "alerta": true
     },
     {
       "texto": "Duas publicações responderam por 61% das views de @aponte_recife no trimestre.",
-      "base": "401.984 de 659.846 views, em 30 publicações.",
+      "base": "402.006 de 659.999 views, em 30 publicações.",
       "perfil": "@aponte_recife"
     },
     {
       "texto": "Duas publicações responderam por 95% das views de @entranatoca no trimestre.",
-      "base": "1.652.500 de 1.737.241 views, em 11 publicações.",
+      "base": "1.652.503 de 1.737.265 views, em 11 publicações.",
       "perfil": "@entranatoca"
     }
   ],
@@ -149,8 +149,8 @@
           "handle": "@aponte_recife",
           "periodo": "2026-11",
           "publicacoes": 8,
-          "alcance": 259207,
-          "views": 491294,
+          "alcance": 259235,
+          "views": 491374,
           "likes": 14136,
           "comentarios": 778,
           "compartilhamentos": 2306,
@@ -162,14 +162,14 @@
             "Carrossel": 2,
             "Imagem": 1
           },
-          "media_views": 61412,
+          "media_views": 61422,
           "destaques": [
             {
               "data": "2026-11-19",
               "tipo": "Carrossel",
               "titulo": "“Combati o bom combate, acabei a carreira, guardei a fé",
               "link": "https://www.instagram.com/p/Df7IXOUm5AP/",
-              "views": 375451,
+              "views": 375471,
               "alcance": 193203,
               "interacoes": 12058,
               "taxa": 3.2,
@@ -184,8 +184,8 @@
           "handle": "@somosaponte",
           "periodo": "2026-11",
           "publicacoes": 5,
-          "alcance": 39564,
-          "views": 72187,
+          "alcance": 39597,
+          "views": 72233,
           "likes": 2676,
           "comentarios": 33,
           "compartilhamentos": 173,
@@ -196,14 +196,14 @@
             "Carrossel": 2,
             "Reels": 3
           },
-          "media_views": 14437,
+          "media_views": 14447,
           "destaques": [
             {
               "data": "2026-11-01",
               "tipo": "Carrossel",
               "titulo": "A Reforma Protestante reafirmou o Evangelho de Jesus Cristo como o centro da nossa caminhada",
               "link": "https://www.instagram.com/p/DfLdRCyANsz/",
-              "views": 30193,
+              "views": 30206,
               "alcance": 13250,
               "interacoes": 1231,
               "taxa": 4.1,
@@ -283,7 +283,7 @@
           "periodo": "2026-11",
           "publicacoes": 1,
           "alcance": 4764,
-          "views": 9321,
+          "views": 9329,
           "likes": 244,
           "comentarios": 11,
           "compartilhamentos": 55,
@@ -293,15 +293,15 @@
           "por_formato": {
             "Imagem": 1
           },
-          "media_views": 9321,
+          "media_views": 9329,
           "destaques": []
         },
         {
           "handle": "@opatiodaponte",
           "periodo": "2026-11",
           "publicacoes": 3,
-          "alcance": 1738,
-          "views": 2861,
+          "alcance": 1740,
+          "views": 2865,
           "likes": 96,
           "comentarios": 24,
           "compartilhamentos": 8,
@@ -311,7 +311,7 @@
           "por_formato": {
             "Reels": 3
           },
-          "media_views": 954,
+          "media_views": 955,
           "destaques": [
             {
               "data": "2026-11-10",
@@ -334,8 +334,8 @@
     },
     "youtube": {
       "videos": 10,
-      "views": 16470,
-      "media_views": 1647,
+      "views": 16492,
+      "media_views": 1649,
       "likes": 521,
       "comentarios": 16,
       "interacoes": 537,
@@ -344,19 +344,19 @@
           "id": "oM1To9PzOCg",
           "titulo": "Culto Clássico | com Ivan Rocha e Nós em Um",
           "data": "2026-11-18",
-          "views": 2840,
+          "views": 2847,
           "likes": 105,
           "comentarios": 9,
           "duracao": "PT2H7M20S",
           "url": "https://www.youtube.com/watch?v=oM1To9PzOCg",
-          "pct_acima": 72,
+          "pct_acima": 73,
           "thumb": "data:image/jpeg;base64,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"
         },
         {
           "id": "T7Z_0IQcuR4",
           "titulo": "Depois do Monte - Ep. 7 - \"Fé que Atravessa a Multidão e Abre os Olhos\" por Pr. Digo Karagulian",
           "data": "2026-11-22",
-          "views": 2245,
+          "views": 2249,
           "likes": 64,
           "comentarios": 0,
           "duracao": "PT46M38S",
@@ -368,7 +368,7 @@
           "id": "ysux_BJZia0",
           "titulo": "Depois do Monte - Ep. 6 - \"Mesa de Pecadores e Odres Novos\" por Pr. Guilherme Franco",
           "data": "2026-11-09",
-          "views": 1841,
+          "views": 1846,
           "likes": 57,
           "comentarios": 1,
           "duracao": "PT50M29S",
@@ -380,8 +380,8 @@
       "comparativo": {
         "label": "Outubro 2026",
         "views": {
-          "antes": 12132,
-          "pct": 35.8
+          "antes": 12136,
+          "pct": 35.9
         },
         "likes": {
           "antes": 334,
@@ -428,13 +428,13 @@
     "instagram": [
       {
         "handle": "@aponte_recife",
-        "seguidores": 41234,
+        "seguidores": 41238,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 30,
-          "alcance": 352056,
-          "views": 659846,
+          "alcance": 352155,
+          "views": 659999,
           "likes": 21543,
           "comentarios": 1063,
           "compartilhamentos": 3138,
@@ -452,7 +452,7 @@
               "tipo": "Carrossel",
               "titulo": "“Combati o bom combate, acabei a carreira, guardei a fé",
               "link": "https://www.instagram.com/p/Df7IXOUm5AP/",
-              "views": 375451,
+              "views": 375471,
               "alcance": 193203,
               "interacoes": 12058,
               "taxa": 3.2,
@@ -466,7 +466,7 @@
               "tipo": "Reels",
               "titulo": "Pontes são construídas sobre pilares",
               "link": "https://www.instagram.com/reel/DfUxbR_pzYD/",
-              "views": 26533,
+              "views": 26535,
               "alcance": 14005,
               "interacoes": 1506,
               "taxa": 5.7,
@@ -480,7 +480,7 @@
               "tipo": "Imagem",
               "titulo": "Vamos celebrar nosso aniversário juntos",
               "link": "https://www.instagram.com/p/DfXQr8-Jw4N/",
-              "views": 25960,
+              "views": 25962,
               "alcance": 12070,
               "interacoes": 1041,
               "taxa": 4,
@@ -495,7 +495,7 @@
             "Reels": 28.6,
             "Imagem": 5
           },
-          "media_views": 21995
+          "media_views": 22000
         },
         "genna_pendente": null,
         "insights": {
@@ -546,8 +546,8 @@
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 10,
-          "alcance": 84448,
-          "views": 138142,
+          "alcance": 84512,
+          "views": 138200,
           "likes": 5380,
           "comentarios": 71,
           "compartilhamentos": 369,
@@ -564,7 +564,7 @@
               "tipo": "Carrossel",
               "titulo": "A Reforma Protestante reafirmou o Evangelho de Jesus Cristo como o centro da nossa caminhada",
               "link": "https://www.instagram.com/p/DfLdRCyANsz/",
-              "views": 30193,
+              "views": 30206,
               "alcance": 13250,
               "interacoes": 1231,
               "taxa": 4.1,
@@ -578,7 +578,7 @@
               "tipo": "Reels",
               "titulo": "Estamos começando uma nova série de mensagens em todas as nossas igrejas, com o título",
               "link": "https://www.instagram.com/reel/DeCHgZghN1b/",
-              "views": 24440,
+              "views": 24442,
               "alcance": 15547,
               "interacoes": 1593,
               "taxa": 6.5,
@@ -606,7 +606,7 @@
             "Reels": 65.8,
             "Carrossel": 34.2
           },
-          "media_views": 13814
+          "media_views": 13820
         },
         "genna_pendente": null,
         "insights": {
@@ -657,13 +657,13 @@
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 11,
-          "alcance": 52929,
-          "views": 1737241,
-          "likes": 137180,
+          "alcance": 52936,
+          "views": 1737265,
+          "likes": 137179,
           "comentarios": 3970,
           "compartilhamentos": 3282,
           "salvamentos": 87,
-          "interacoes": 145002,
+          "interacoes": 145000,
           "taxa_engajamento": 8.3,
           "por_formato": {
             "Imagem": 1,
@@ -678,7 +678,7 @@
               "link": "https://www.instagram.com/reel/DcyhuWXTOPR/",
               "views": 1074403,
               "alcance": 10273,
-              "interacoes": 67606,
+              "interacoes": 67605,
               "taxa": 6.3,
               "salvamentos": 25,
               "compartilhamentos": 1992,
@@ -690,9 +690,9 @@
               "tipo": "Reels",
               "titulo": "Não é confiando na nossa força",
               "link": "https://www.instagram.com/reel/Dcygo2ezgoH/",
-              "views": 578097,
+              "views": 578100,
               "alcance": 6596,
-              "interacoes": 73843,
+              "interacoes": 73842,
               "taxa": 12.8,
               "salvamentos": 15,
               "compartilhamentos": 1058,
@@ -704,7 +704,7 @@
               "tipo": "Carrossel",
               "titulo": "Eu sei… depois desses dias de Entocados, dá vontade de nunca mais ir embora",
               "link": "https://www.instagram.com/p/DdFInV2Fszs/",
-              "views": 19099,
+              "views": 19105,
               "alcance": 7251,
               "interacoes": 710,
               "taxa": 3.7,
@@ -719,7 +719,7 @@
             "Carrossel": 2,
             "Imagem": 0.2
           },
-          "media_views": 157931
+          "media_views": 157933
         },
         "genna_pendente": null,
         "insights": null,
@@ -731,13 +731,13 @@
       },
       {
         "handle": "@estacaodaponte",
-        "seguidores": 2910,
+        "seguidores": 2907,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 6,
-          "alcance": 54999,
-          "views": 102602,
+          "alcance": 55004,
+          "views": 102607,
           "likes": 2817,
           "comentarios": 73,
           "compartilhamentos": 519,
@@ -755,7 +755,7 @@
               "tipo": "Imagem",
               "titulo": "| ESTAÇÃO c/ @marcotellesbt 🚉 Neste sábado, teremos uma noite especial no culto da Estação",
               "link": "https://www.instagram.com/p/DeaAlzrS3CV/",
-              "views": 43915,
+              "views": 43916,
               "alcance": 20768,
               "interacoes": 1061,
               "taxa": 2.4,
@@ -769,7 +769,7 @@
               "tipo": "Reels",
               "titulo": "🚨 ATENÇÃO, ESTAÇÃO",
               "link": "https://www.instagram.com/reel/DeelCPKxqzE/",
-              "views": 22666,
+              "views": 22668,
               "alcance": 15419,
               "interacoes": 1092,
               "taxa": 4.8,
@@ -783,7 +783,7 @@
               "tipo": "Reels",
               "titulo": "Que noite especial",
               "link": "https://www.instagram.com/reel/DenjAkkRIQ7/",
-              "views": 18961,
+              "views": 18962,
               "alcance": 11933,
               "interacoes": 760,
               "taxa": 4,
@@ -798,7 +798,7 @@
             "Reels": 40.6,
             "Carrossel": 5
           },
-          "media_views": 17100
+          "media_views": 17101
         },
         "genna_pendente": null,
         "insights": null,
@@ -815,8 +815,8 @@
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 4,
-          "alcance": 4137,
-          "views": 8890,
+          "alcance": 4140,
+          "views": 8891,
           "likes": 237,
           "comentarios": 4,
           "compartilhamentos": 21,
@@ -833,8 +833,8 @@
               "tipo": "Imagem",
               "titulo": "| QUEM ESTÁ NO CONTROLE",
               "link": "https://www.instagram.com/p/DdPDofdxve5/",
-              "views": 4761,
-              "alcance": 2234,
+              "views": 4762,
+              "alcance": 2237,
               "interacoes": 66,
               "taxa": 1.4,
               "salvamentos": 0,
@@ -893,7 +893,7 @@
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 2,
           "alcance": 8068,
-          "views": 14168,
+          "views": 14181,
           "likes": 465,
           "comentarios": 24,
           "compartilhamentos": 66,
@@ -910,7 +910,7 @@
               "tipo": "Imagem",
               "titulo": "O Natal chegou com um presente especial para a nossa igreja",
               "link": "https://www.instagram.com/p/DgN4jyTRoOT/",
-              "views": 9321,
+              "views": 9329,
               "alcance": 4764,
               "interacoes": 327,
               "taxa": 3.5,
@@ -924,7 +924,7 @@
               "tipo": "Reels",
               "titulo": "Ao infinito... e além",
               "link": "https://www.instagram.com/reel/DfHsovERAEe/",
-              "views": 4847,
+              "views": 4852,
               "alcance": 3304,
               "interacoes": 254,
               "taxa": 5.2,
@@ -938,7 +938,7 @@
             "Imagem": 65.8,
             "Reels": 34.2
           },
-          "media_views": 7084
+          "media_views": 7091
         },
         "genna_pendente": null,
         "insights": null,
@@ -950,19 +950,19 @@
       },
       {
         "handle": "@opatiodaponte",
-        "seguidores": 2561,
+        "seguidores": 2560,
         "seguidores_medido_em": "2026-08-06",
         "genna": {
           "periodo": "2026-09-01 a 2026-11-30",
           "publicacoes": 17,
-          "alcance": 32606,
-          "views": 60348,
-          "likes": 1944,
+          "alcance": 32608,
+          "views": 60357,
+          "likes": 1945,
           "comentarios": 180,
           "compartilhamentos": 281,
           "salvamentos": 47,
-          "interacoes": 2504,
-          "taxa_engajamento": 4.1,
+          "interacoes": 2505,
+          "taxa_engajamento": 4.2,
           "por_formato": {
             "Reels": 14,
             "Imagem": 1,
@@ -1008,7 +1008,7 @@
               "taxa": 1.5,
               "salvamentos": 2,
               "compartilhamentos": 21,
-              "pct_acima": 33,
+              "pct_acima": 32,
               "thumb": "data:image/jpeg;base64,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"
             }
           ],
@@ -1030,8 +1030,8 @@
     ],
     "youtube": {
       "videos": 35,
-      "views": 43772,
-      "media_views": 1251,
+      "views": 43811,
+      "media_views": 1252,
       "likes": 1334,
       "comentarios": 38,
       "interacoes": 1372,
@@ -1040,18 +1040,18 @@
           "id": "SSbPP6Ky4NM",
           "titulo": "\"Daniel na Cova dos Leões\" por Digo Karagulian",
           "data": "2026-09-27",
-          "views": 2871,
+          "views": 2872,
           "likes": 77,
           "comentarios": 0,
           "duracao": "PT39M32S",
           "url": "https://www.youtube.com/watch?v=SSbPP6Ky4NM",
-          "pct_acima": 130
+          "pct_acima": 129
         },
         {
           "id": "oM1To9PzOCg",
           "titulo": "Culto Clássico | com Ivan Rocha e Nós em Um",
           "data": "2026-11-18",
-          "views": 2840,
+          "views": 2847,
           "likes": 105,
           "comentarios": 9,
           "duracao": "PT2H7M20S",
@@ -1062,7 +1062,7 @@
           "id": "LAbtODdTGiU",
           "titulo": "\"Falsos profetas e as palavras mais impactantes\" por Guilherme Franco",
           "data": "2026-09-13",
-          "views": 2588,
+          "views": 2596,
           "likes": 94,
           "comentarios": 3,
           "duracao": "PT56M38S",
@@ -1073,28 +1073,28 @@
       "mensais": [
         {
           "curto": "Set/26",
-          "views": 15170,
+          "views": 15183,
           "videos": 11
         },
         {
           "curto": "Out/26",
-          "views": 12132,
+          "views": 12136,
           "videos": 14
         },
         {
           "curto": "Nov/26",
-          "views": 16470,
+          "views": 16492,
           "videos": 10
         }
       ],
       "inscritos": 19700,
       "ritmo_inscritos": {
         "de": "2026-10-13",
-        "ate": "2026-12-28",
+        "ate": "2026-12-29",
         "diferenca": 200,
         "por_dia": 2.6
       },
-      "views_totais": 1369743,
+      "views_totais": 1369038,
       "videos_totais": 1122,
       "fonte": "data-api",
       "top": [
@@ -1102,7 +1102,7 @@
           "id": "SSbPP6Ky4NM",
           "titulo": "\"Daniel na Cova dos Leões\" por Digo Karagulian",
           "data": "2026-09-27",
-          "views": 2871,
+          "views": 2872,
           "likes": 77,
           "comentarios": 0,
           "duracao": "PT39M32S",
@@ -1113,7 +1113,7 @@
           "id": "oM1To9PzOCg",
           "titulo": "Culto Clássico | com Ivan Rocha e Nós em Um",
           "data": "2026-11-18",
-          "views": 2840,
+          "views": 2847,
           "likes": 105,
           "comentarios": 9,
           "duracao": "PT2H7M20S",
@@ -1124,7 +1124,7 @@
           "id": "LAbtODdTGiU",
           "titulo": "\"Falsos profetas e as palavras mais impactantes\" por Guilherme Franco",
           "data": "2026-09-13",
-          "views": 2588,
+          "views": 2596,
           "likes": 94,
           "comentarios": 3,
           "duracao": "PT56M38S",
